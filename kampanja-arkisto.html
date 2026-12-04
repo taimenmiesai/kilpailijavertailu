@@ -14,7 +14,7 @@
 <header class="top">
   <div class="wrap">
     <a class="brandlink" href="index.html"><strong>Kilpailijavertailu</strong></a>
-    <span class="updated">Päivitetty <time datetime="2026-11-26T07:20+02:00">26.11.2026 klo 7.20</time></span>
+    <span class="updated">Päivitetty <time datetime="2026-12-04T20:30+02:00">4.12.2026 klo 20.30</time></span>
     <button type="button" class="navtoggle" aria-expanded="false" aria-controls="navlist"><span aria-hidden="true">☰</span> Valikko</button>
     <nav class="mainnav" aria-label="Päävalikko">
       <ul id="navlist">
@@ -25,9 +25,10 @@
           <button type="button" class="subtoggle" aria-expanded="false" aria-controls="sub-kilp">Kilpailijat <span aria-hidden="true">▾</span></button>
           <ul class="sub" id="sub-kilp">
             <li><a href="kilpailijat.html">Kaikki kilpailijat</a></li>
-            <li><a href="kilpailija-a.html"><span class="dot" style="background:var(--ka)"></span>Kilpailija A</a></li>
-            <li><a href="kilpailija-b.html"><span class="dot" style="background:var(--kb)"></span>Kilpailija B</a></li>
-            <li><a href="kilpailija-c.html"><span class="dot" style="background:var(--kc)"></span>Kilpailija C</a></li>
+            <li><a href="ruoto.html"><span class="dot" style="background:var(--ruoto)"></span>Ruoto</a></li>
+            <li><a href="kurre.html"><span class="dot" style="background:var(--kurre)"></span>Kurre</a></li>
+            <li><a href="soder.html"><span class="dot" style="background:var(--soder)"></span>Söder Sportfiske</a></li>
+            <li><a href="baits.html"><span class="dot" style="background:var(--baits)"></span>Baits</a></li>
           </ul>
         </li>
         <li><a href="hintavertailu.html">Hintavertailu</a></li>
@@ -39,12 +40,11 @@
 </header>
 
 <main class="wrap" id="top">
-  <p class="fiction-note">Esimerkkisivusto: kaikki kaupat, tuotteet, hinnat ja kampanjat ovat keksittyjä.</p>
   <p class="crumbs"><a href="index.html">Etusivu</a> › Kampanja-arkisto</p>
   <section id="arkisto">
     <h1>Kampanja-arkisto</h1>
     <p class="lede">Kilpailijoiden ja omat kampanjat kalenterina tai listana. Valitse aikaväli, vertaa jaksoja ja suodata kilpailijoita. Kampanjan tiedot aukeavat klikkaamalla.</p>
-    <div class="demo-note"><b>Huom.:</b> Arkisto on havainnollistus. Kaikki kampanjat ovat keksittyjä. <i>Havainto 26.11.</i> -kampanjat (kalenterissa yhtenäinen viiva) kuvaavat etusivuilta tehtyjä havaintoja. <i>Esimerkki</i>-kampanjat (raidallinen viiva) kuvaavat tietoja, joita ei vielä seurata: kilpailijoiden sähköpostit, omat kampanjat, vuoden 2026 aiemmat kampanjat talvesta syksyyn ja vuoden 2025 kampanjat.</div>
+    <div class="demo-note"><b>Huom.:</b> Kilpailijoiden kampanjat on kerätty kauppojen etusivuilta 26.11. ja 4.12.2026 (kalenterissa yhtenäinen viiva). Kun kampanjan loppupäivä ei näkynyt sivulla, se on arvioitu, ja tämä kerrotaan kampanjan tiedoissa. <i>Esimerkki</i>-kampanjat (raidallinen viiva) ovat omien kampanjoiden havainnollistuksia, koska omaa kampanjadataa ei ole vielä liitetty.</div>
     <div class="viewtabs" role="group" aria-label="Näkymä">
       <button type="button" id="v-cal" aria-pressed="true">Kalenteri</button>
       <button type="button" id="v-list" aria-pressed="false">Lista</button>
@@ -54,15 +54,16 @@
         <fieldset>
           <legend>Näytä</legend>
           <label><input type="checkbox" data-who="oma" checked><span class="swatch" style="background:var(--oma)"></span>Omat</label>
-          <label><input type="checkbox" data-who="a" checked><span class="swatch" style="background:var(--ka)"></span>Kilpailija A</label>
-          <label><input type="checkbox" data-who="b" checked><span class="swatch" style="background:var(--kb)"></span>Kilpailija B</label>
-          <label><input type="checkbox" data-who="c" checked><span class="swatch" style="background:var(--kc)"></span>Kilpailija C</label>
+          <label><input type="checkbox" data-who="ruoto" checked><span class="swatch" style="background:var(--ruoto)"></span>Ruoto</label>
+          <label><input type="checkbox" data-who="kurre" checked><span class="swatch" style="background:var(--kurre)"></span>Kurre</label>
+          <label><input type="checkbox" data-who="soder" checked><span class="swatch" style="background:var(--soder)"></span>Söder</label>
+          <label><input type="checkbox" data-who="baits" checked><span class="swatch" style="background:var(--baits)"></span>Baits</label>
         </fieldset>
         <fieldset>
           <legend>Aikaväli</legend>
           <select id="c-preset" aria-label="Valmis aikaväli">
             <option value="2026-11-01|2026-12-31">Marras–joulukuu 2026</option>
-            <option value="2026-11-16|2026-12-07">Black Friday -kausi 2026</option>
+            <option value="2026-11-16|2026-12-20">Black Friday -kausi 2026</option>
             <option value="2026-09-01|2026-12-31">Syys–joulukuu 2026</option>
             <option value="2026-01-01|2026-02-28">Talvi 2026 (tammi–helmi)</option>
             <option value="2026-03-01|2026-05-31">Kevät 2026 (maalis–touko)</option>
@@ -80,9 +81,9 @@
         </fieldset>
       </div>
       <div class="cal-legend">
-        <span><i class="lg-real"></i>Etusivuhavainto</span>
+        <span><i class="lg-real"></i>Kerätty etusivulta</span>
         <span><i class="lg-demo"></i>Esimerkki</span>
-        <span><i class="cal-today" style="position:static;display:inline-block;height:12px"></i>Tänään 26.11.</span>
+        <span><i class="cal-today" style="position:static;display:inline-block;height:12px"></i>Tänään 4.12.</span>
         <span>Pyöreä viiva = sähköposti</span>
       </div>
       <div id="c-cals"></div>
@@ -96,32 +97,76 @@
     <p class="note">Avaa rivi klikkaamalla.</p>
     <div class="archive">
       <details>
-        <summary><span class="date">26.11.2026</span><span class="who"><span class="dot" style="background:var(--kc)"></span>Kilpailija C</span><span class="theme">Black Week – päivän tarjous</span><span class="badges"><span class="badge">Etusivu</span><span class="badge real">Havainto 26.11.</span><span class="chev" aria-hidden="true">›</span></span></summary>
-        <dl><dt>Otsikko</dt><dd>”Black Week” + ”Päivän tarjous”</dd><dt>Kesto</dt><dd>Black Week, tuotekorteissa lähtölaskuri (4 päivää jäljellä)</dd><dt>Alennus</dt><dd>Kategoriat −15…−30 %, päivän tarjous Jigi 14 cm 12,90 € (A 18,90 €, B 19,90 €)</dd><dt>Tuotteet</dt><dd>Vieheet, vavat, kelat, vaatteet ja elektroniikan joulutarjoukset (Karttaplotteri 9″ 869 €)</dd><dt>Keinot</dt><dd>Päivittäin vaihtuva tarjous, lähtölaskurit, yliviivatut ennen-hinnat, Supertarjoukset-valikko</dd><dt>Lähde</dt><dd><a href="kilpailija-c.html">Etusivun havainnekuva</a></dd></dl>
+        <summary><span class="date">4.12.2026</span><span class="who"><span class="dot" style="background:var(--ruoto)"></span>Ruoto</span><span class="theme">Livescope 2 – nyt myynnissä</span><span class="badges"><span class="badge">Etusivu</span><span class="badge real">Kerätty 4.12.</span><span class="chev" aria-hidden="true">›</span></span></summary>
+        <dl><dt>Otsikko</dt><dd>”Garmin Livescope 2 – uutuudet nyt myynnissä”</dd><dt>Hinnat</dt><dd>LVS44 2 229 €, LVS42HD 2 239 €</dd><dt>Kesto</dt><dd>Havaittu 4.12., loppu ei tiedossa</dd><dt>Lähde</dt><dd><a href="ruoto.html">Kilpailijan sivu</a></dd></dl>
       </details>
       <details>
-        <summary><span class="date">26.11.2026</span><span class="who"><span class="dot" style="background:var(--kb)"></span>Kilpailija B</span><span class="theme">Black Friday 2026</span><span class="badges"><span class="badge">Etusivu</span><span class="badge real">Havainto 26.11.</span><span class="chev" aria-hidden="true">›</span></span></summary>
-        <dl><dt>Otsikko</dt><dd>”Black Friday 23.–30.11.”</dd><dt>Kesto</dt><dd>23.–30.11.2026 (8 päivää)</dd><dt>Alennus</dt><dd>ALE −10…−40 %, 380 tuotetta tarjouksessa</dd><dt>Tuotteet</dt><dd>Painopiste vaatteissa, esim. untuvatakki 399 € (ennen 529 €)</dd><dt>Keinot</dt><dd>Hero-karuselli, kampanjamerkki tuotekuvissa, ilmainen toimitus yli 90 €</dd><dt>Lähde</dt><dd><a href="kilpailija-b.html">Etusivun havainnekuva</a></dd></dl>
+        <summary><span class="date">4.12.2026</span><span class="who"><span class="dot" style="background:var(--ruoto)"></span>Ruoto</span><span class="theme">Joululahjat</span><span class="badges"><span class="badge">Etusivu</span><span class="badge real">Kerätty 4.12.</span><span class="chev" aria-hidden="true">›</span></span></summary>
+        <dl><dt>Keinot</dt><dd>JOULULAHJAT ensimmäisenä päävalikossa</dd><dt>Kesto</dt><dd>Havaittu 4.12., loppu arvio (jouluaatto)</dd><dt>Lähde</dt><dd><a href="ruoto.html">Kilpailijan sivu</a></dd></dl>
       </details>
       <details>
-        <summary><span class="date">26.11.2026</span><span class="who"><span class="dot" style="background:var(--ka)"></span>Kilpailija A</span><span class="theme">Musta marraskuu</span><span class="badges"><span class="badge">Etusivu</span><span class="badge real">Havainto 26.11.</span><span class="chev" aria-hidden="true">›</span></span></summary>
-        <dl><dt>Otsikko</dt><dd>”Satoja tuotteita edullisemmin koko marraskuun”</dd><dt>Kesto</dt><dd>Koko marraskuu</dd><dt>Alennus</dt><dd>Ei prosentteja etusivulla</dd><dt>Tuotteet</dt><dd>Neljä kategoriaa: kalastus, veneily, perhokalastus, retkeily</dd><dt>Keinot</dt><dd>Niukkuus (”rajattu erä”), 30 päivän hintatakuu</dd><dt>Lähde</dt><dd><a href="kilpailija-a.html">Etusivun havainnekuva</a></dd></dl>
+        <summary><span class="date">4.12.2026</span><span class="who"><span class="dot" style="background:var(--kurre)"></span>Kurre</span><span class="theme">Fjällräven talvivaatteet</span><span class="badges"><span class="badge">Etusivu</span><span class="badge real">Kerätty 4.12.</span><span class="chev" aria-hidden="true">›</span></span></summary>
+        <dl><dt>Otsikko</dt><dd>”Fjällräven talvivaatteet – pysy lämpimänä tyylillä”</dd><dt>Kesto</dt><dd>Havaittu 4.12., loppu ei tiedossa</dd><dt>Alennus</dt><dd>Ei alennusta herossa</dd><dt>Lähde</dt><dd><a href="kurre.html">Kilpailijan sivu</a></dd></dl>
       </details>
       <details>
-        <summary><span class="date">26.11.2026</span><span class="who"><span class="dot" style="background:var(--ka)"></span>Kilpailija A</span><span class="theme">Anturi S4 – ennakkovaraus</span><span class="badges"><span class="badge">Etusivu</span><span class="badge real">Havainto 26.11.</span><span class="chev" aria-hidden="true">›</span></span></summary>
-        <dl><dt>Otsikko</dt><dd>”Uusi anturi S4 nyt ennakkovarattavissa”</dd><dt>Kesto</dt><dd>Toistaiseksi</dd><dt>Alennus</dt><dd>Ei alennusta: S4 1 890 €, S4 HD 2 090 €</dd><dt>Huomio</dt><dd>Kilpailija B:llä samat anturit 200–300 € halvemmalla</dd><dt>Lähde</dt><dd><a href="hintavertailu.html">Hintavertailu</a></dd></dl>
+        <summary><span class="date">4.12.2026</span><span class="who"><span class="dot" style="background:var(--soder)"></span>Söder</span><span class="theme">Deal of the Day: OGP Seatrout Box</span><span class="badges"><span class="badge">Etusivu</span><span class="badge real">Kerätty 4.12.</span><span class="chev" aria-hidden="true">›</span></span></summary>
+        <dl><dt>Tarjous</dt><dd>OGP Seatrout Anglers Surprise Box 18,90 € (ennen 46,90 €, −60 %)</dd><dt>Lähde</dt><dd><a href="soder.html">Kilpailijan sivu</a></dd></dl>
       </details>
       <details>
-        <summary><span class="date">24.11.2026</span><span class="who"><span class="dot" style="background:var(--kc)"></span>Kilpailija C</span><span class="theme">Black Week alkaa</span><span class="badges"><span class="badge">Sähköposti</span><span class="badge demo">Esimerkki</span><span class="chev" aria-hidden="true">›</span></span></summary>
-        <dl><dt>Aiherivi</dt><dd>”Black Week on täällä – jopa −30 %”</dd><dt>Lähetetty</dt><dd>ma 24.11.2026 klo 8.00</dd><dt>Kesto</dt><dd>24.11.–1.12.2026</dd><dt>Alennus</dt><dd>−15…−30 %, osa tuotteista rajattu pois</dd><dt>Tuotteet</dt><dd>Omien merkkien vavat, vieheet ja laukut</dd><dt>CTA</dt><dd>”Katso kaikki tarjoukset”</dd></dl>
+        <summary><span class="date">4.12.2026</span><span class="who"><span class="dot" style="background:var(--soder)"></span>Söder</span><span class="theme">Mega Deal</span><span class="badges"><span class="badge">Etusivu</span><span class="badge real">Kerätty 4.12.</span><span class="chev" aria-hidden="true">›</span></span></summary>
+        <dl><dt>Keinot</dt><dd>”Mega Deal!” -laskurit 15–16 päivää, mm. Westin Ricky The Roach Limited Edition alk. 11,90 € (ennen 23,90 €)</dd><dt>Lähde</dt><dd><a href="soder.html">Kilpailijan sivu</a></dd></dl>
       </details>
       <details>
-        <summary><span class="date">20.11.2026</span><span class="who"><span class="dot" style="background:var(--ka)"></span>Kilpailija A</span><span class="theme">Ennakko kanta-asiakkaille</span><span class="badges"><span class="badge">Sähköposti</span><span class="badge demo">Esimerkki</span><span class="chev" aria-hidden="true">›</span></span></summary>
-        <dl><dt>Aiherivi</dt><dd>”Kanta-asiakkaana pääset ostoksille ennen muita”</dd><dt>Lähetetty</dt><dd>to 20.11.2026 klo 16.00</dd><dt>Kesto</dt><dd>20.–23.11.2026</dd><dt>Alennus</dt><dd>Kanta-asiakashinnat valikoiduista tuotteista</dd><dt>Tuotteet</dt><dd>Luotaimet, oman merkin vavat, retkeilyvaatteet</dd><dt>CTA</dt><dd>”Kirjaudu ja katso hintasi”</dd></dl>
+        <summary><span class="date">4.12.2026</span><span class="who"><span class="dot" style="background:var(--baits)"></span>Baits</span><span class="theme">Lahjakortti joululahjaksi</span><span class="badges"><span class="badge">Etusivu</span><span class="badge real">Kerätty 4.12.</span><span class="chev" aria-hidden="true">›</span></span></summary>
+        <dl><dt>Otsikko</dt><dd>”Anna valinnanvaraa lahjaksi – Baits.fi-lahjakortilla saaja valitsee itse suosikkinsa!”</dd><dt>Kesto</dt><dd>Havaittu 4.12., loppu arvio</dd><dt>Lähde</dt><dd><a href="baits.html">Kilpailijan sivu</a></dd></dl>
       </details>
       <details>
-        <summary><span class="date">14.11.2026</span><span class="who"><span class="dot" style="background:var(--kb)"></span>Kilpailija B</span><span class="theme">Joululahjaopas kalastajalle</span><span class="badges"><span class="badge">Sähköposti</span><span class="badge demo">Esimerkki</span><span class="chev" aria-hidden="true">›</span></span></summary>
-        <dl><dt>Aiherivi</dt><dd>”Lahjaideoita kalastajalle alle 50 €”</dd><dt>Lähetetty</dt><dd>pe 14.11.2026 klo 10.00</dd><dt>Kesto</dt><dd>Jouluun asti</dd><dt>Alennus</dt><dd>Ei alennusta, ilmainen toimitus yli 90 €</dd><dt>Tuotteet</dt><dd>Vaappu 12 cm, monitoimityökalu, perhonsidontasetti</dd><dt>CTA</dt><dd>”Katso lahjaideat”</dd></dl>
+        <summary><span class="date">4.12.2026</span><span class="who"><span class="dot" style="background:var(--baits)"></span>Baits</span><span class="theme">Väinö Ice Lodge -pilkkiteltat</span><span class="badges"><span class="badge">Etusivu</span><span class="badge real">Kerätty 4.12.</span><span class="chev" aria-hidden="true">›</span></span></summary>
+        <dl><dt>Hinnat</dt><dd>Malli 600 749 €, malli 800 799 €</dd><dt>Kesto</dt><dd>Havaittu 4.12., loppu ei tiedossa</dd><dt>Lähde</dt><dd><a href="baits.html">Kilpailijan sivu</a></dd></dl>
+      </details>
+      <details>
+        <summary><span class="date">4.12.2026</span><span class="who"><span class="dot" style="background:var(--baits)"></span>Baits</span><span class="theme">Pro-vakuumipussit: 5 kpl = −25 %</span><span class="badges"><span class="badge">Etusivu</span><span class="badge real">Kerätty 4.12.</span><span class="chev" aria-hidden="true">›</span></span></summary>
+        <dl><dt>Alennus</dt><dd>Osta vähintään 5 kpl = −25 %</dd><dt>Kesto</dt><dd>Havaittu 4.12., loppu ei tiedossa</dd><dt>Lähde</dt><dd><a href="baits.html">Kilpailijan sivu</a></dd></dl>
+      </details>
+      <details>
+        <summary><span class="date">4.12.2026</span><span class="who"><span class="dot" style="background:var(--baits)"></span>Baits</span><span class="theme">Robota RV1 rahtivapaasti</span><span class="badges"><span class="badge">Etusivu</span><span class="badge real">Kerätty 4.12.</span><span class="chev" aria-hidden="true">›</span></span></summary>
+        <dl><dt>Tarjous</dt><dd>Robota RV1 -kenttävannesaha 3 490 €, toimitus 0 € koko Suomeen</dd><dt>Kesto</dt><dd>Havaittu 4.12., loppu ei tiedossa</dd><dt>Lähde</dt><dd><a href="baits.html">Kilpailijan sivu</a></dd></dl>
+      </details>
+      <details>
+        <summary><span class="date">4.12.2026</span><span class="who"><span class="dot" style="background:var(--baits)"></span>Baits</span><span class="theme">Pilkkiteltta erikoishintaan</span><span class="badges"><span class="badge">Etusivu</span><span class="badge real">Kerätty 4.12.</span><span class="chev" aria-hidden="true">›</span></span></summary>
+        <dl><dt>Tarjous</dt><dd>Scandinavian Tackle Orange 1 -pilkkiteltta 109 € (ennen 169 €, −36 %)</dd><dt>Kesto</dt><dd>Havaittu 4.12., loppu ei tiedossa</dd><dt>Lähde</dt><dd><a href="baits.html">Kilpailijan sivu</a></dd></dl>
+      </details>
+      <details>
+        <summary><span class="date">26.11.2026</span><span class="who"><span class="dot" style="background:var(--ruoto)"></span>Ruoto</span><span class="theme">Livescope 2 – ennakkovaraus</span><span class="badges"><span class="badge">Etusivu</span><span class="badge real">Kerätty 26.11.</span><span class="chev" aria-hidden="true">›</span></span></summary>
+        <dl><dt>Otsikko</dt><dd>”Garmin Livescope 2 – uutuudet nyt ennakkovarattavissa”</dd><dt>Hinnat</dt><dd>LVS44 2 199 €, LVS42HD 2 299 €</dd><dt>Lähde</dt><dd><a href="ruoto.html">Kilpailijan sivu</a></dd></dl>
+      </details>
+      <details>
+        <summary><span class="date">26.11.2026</span><span class="who"><span class="dot" style="background:var(--kurre)"></span>Kurre</span><span class="theme">Lahjaksi-valikko</span><span class="badges"><span class="badge">Etusivu</span><span class="badge real">Kerätty 26.11. ja 4.12.</span><span class="chev" aria-hidden="true">›</span></span></summary>
+        <dl><dt>Keinot</dt><dd>Lahjaksi omana päävalikon kohtana</dd><dt>Kesto</dt><dd>Loppu arvio (jouluaatto)</dd><dt>Lähde</dt><dd><a href="kurre.html">Kilpailijan sivu</a></dd></dl>
+      </details>
+      <details>
+        <summary><span class="date">26.11.2026</span><span class="who"><span class="dot" style="background:var(--soder)"></span>Söder</span><span class="theme">Black Week</span><span class="badges"><span class="badge">Etusivu</span><span class="badge real">Kerätty 26.11. ja 4.12.</span><span class="chev" aria-hidden="true">›</span></span></summary>
+        <dl><dt>Otsikko</dt><dd>”Black Week”</dd><dt>Kesto</dt><dd>Käynnissä 26.11. ja yhä 4.12. Tuotekorttien laskuri näytti molempina päivinä 4 päivää, joten loppu on arvio.</dd><dt>Alennus</dt><dd>Kategoriat −15…−30 %</dd><dt>Keinot</dt><dd>Lähtölaskurit, yliviivatut ennen-hinnat, Superdeals</dd><dt>Lähde</dt><dd><a href="soder.html">Kilpailijan sivu</a></dd></dl>
+      </details>
+      <details>
+        <summary><span class="date">26.11.2026</span><span class="who"><span class="dot" style="background:var(--soder)"></span>Söder</span><span class="theme">Deal of the Day: Strike Pro Guppie</span><span class="badges"><span class="badge">Etusivu</span><span class="badge real">Kerätty 26.11.</span><span class="chev" aria-hidden="true">›</span></span></summary>
+        <dl><dt>Tarjous</dt><dd>Strike Pro Guppie 13,5 cm 15,90 € (Ruoto 21,99 €, Kurre 23,90 €)</dd><dt>Lähde</dt><dd><a href="soder.html">Kilpailijan sivu</a></dd></dl>
+      </details>
+      <details>
+        <summary><span class="date">26.11.2026</span><span class="who"><span class="dot" style="background:var(--soder)"></span>Söder</span><span class="theme">Garmin Holiday Deals</span><span class="badges"><span class="badge">Etusivu</span><span class="badge real">Kerätty 26.11. ja 4.12.</span><span class="chev" aria-hidden="true">›</span></span></summary>
+        <dl><dt>Tuotteet</dt><dd>GPSMAP 923 1 279 € (ennen 1 549 €). Echomap UHD2 92sv 26.11. 989 €, 4.12. 1 089 €.</dd><dt>Kesto</dt><dd>Laskuri näytti 13 päivää sekä 26.11. että 4.12., joten loppu on arvio.</dd><dt>Lähde</dt><dd><a href="soder.html">Kilpailijan sivu</a></dd></dl>
+      </details>
+      <details>
+        <summary><span class="date">23.11.2026</span><span class="who"><span class="dot" style="background:var(--kurre)"></span>Kurre</span><span class="theme">Black Friday 2026</span><span class="badges"><span class="badge">Etusivu</span><span class="badge real">Kerätty 26.11.</span><span class="chev" aria-hidden="true">›</span></span></summary>
+        <dl><dt>Otsikko</dt><dd>”Black Friday 2026 | 23.11–30.11”</dd><dt>Alennus</dt><dd>ALE −15…−50 %, 499 tuotetta</dd><dt>Tuotteet</dt><dd>Painopiste vaatteissa: Fjällräven, Westin, Svartzonker</dd><dt>Lähde</dt><dd><a href="kurre.html">Kilpailijan sivu</a></dd></dl>
+      </details>
+      <details>
+        <summary><span class="date">1.11.2026</span><span class="who"><span class="dot" style="background:var(--ruoto)"></span>Ruoto</span><span class="theme">Black Friday -hinnat nyt Ruodossa</span><span class="badges"><span class="badge">Etusivu</span><span class="badge real">Kerätty 26.11.</span><span class="chev" aria-hidden="true">›</span></span></summary>
+        <dl><dt>Otsikko</dt><dd>”Black Friday -hinnat nyt Ruodossa”</dd><dt>Kesto</dt><dd>Koko marraskuu (”marraskuun aikana”). Osio poistunut 4.12.</dd><dt>Alennus</dt><dd>Ei prosentteja etusivulla</dd><dt>Keinot</dt><dd>Niukkuus (”vain rajattu erä”), 30 päivän hintatakuu</dd><dt>Lähde</dt><dd><a href="ruoto.html">Kilpailijan sivu</a></dd></dl>
+      </details>
+      <details>
+        <summary><span class="date">1.9.2026</span><span class="who"><span class="dot" style="background:var(--ruoto)"></span>Ruoto</span><span class="theme">Garmin-karttakorttikampanja</span><span class="badges"><span class="badge">Etusivu</span><span class="badge real">Kerätty 26.11. ja 4.12.</span><span class="chev" aria-hidden="true">›</span></span></summary>
+        <dl><dt>Lähde</dt><dd>Etusivun alatunnisteen linkki ”Garmin karttakorttikampanja 1.–30.9.2026”</dd><dt>Kesto</dt><dd>1.–30.9.2026</dd><dt>Lähde</dt><dd><a href="ruoto.html">Kilpailijan sivu</a></dd></dl>
       </details>
     </div>
     </div>
@@ -132,7 +177,7 @@
     <a class="next" href="menetelma.html"><small>Seuraava →</small><b>Menetelmä</b></a>
   </nav>
 
-  <footer>Koottu 26.11.2026. Kaikki kaupat, tuotteet, hinnat ja kampanjat ovat keksittyjä esimerkkejä.</footer>
+  <footer>Koottu 26.11.2026, päivitetty 4.12.2026. Lähteet: <a href="https://www.ruoto.fi/" rel="noopener">ruoto.fi</a>, <a href="https://www.kurre.fi/fi/" rel="noopener">kurre.fi</a>, <a href="https://www.sportfishtackle.fi/" rel="noopener">sportfishtackle.fi</a>, <a href="https://www.baits.fi/" rel="noopener">baits.fi</a>.</footer>
 </main>
 
 <dialog id="lb"><img alt=""></dialog>

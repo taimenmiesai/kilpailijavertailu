@@ -1,84 +1,47 @@
 // Kampanja-arkiston kalenteri
 (function(){
-  var WHO={oma:{n:'Omat',c:'var(--oma)'},a:{n:'Kilpailija A',c:'var(--ka)'},b:{n:'Kilpailija B',c:'var(--kb)'},c:{n:'Kilpailija C',c:'var(--kc)'}};
-  // Kaikki kampanjat ovat keksittyjä. real: true = etusivuhavainto 26.11.2026; false = esimerkki
+  var WHO={oma:{n:'Omat',c:'var(--oma)'},ruoto:{n:'Ruoto',c:'var(--ruoto)'},kurre:{n:'Kurre',c:'var(--kurre)'},soder:{n:'Söder',c:'var(--soder)'},baits:{n:'Baits',c:'var(--baits)'}};
+  // real: true = kerätty kilpailijan etusivulta (obs = havaintopäivät); false = omien kampanjoiden esimerkki
   var C=[
-    {who:'a',s:'2026-09-01',e:'2026-09-30',t:'Karttakorttikampanja',ch:'Etusivu',real:true,f:{'Lähde':'Etusivun alatunnisteen linkki ”Karttakortit edullisemmin 1.–30.9.”','Kesto':'1.–30.9.2026'}},
-    {who:'a',s:'2026-11-01',e:'2026-11-30',t:'Musta marraskuu',ch:'Etusivu',real:true,f:{'Otsikko':'”Satoja tuotteita edullisemmin koko marraskuun”','Kesto':'Koko marraskuu','Alennus':'Ei prosentteja etusivulla','Tuotteet':'Kalastus, veneily, perhokalastus, retkeily','Keinot':'Niukkuus (”rajattu erä”), 30 päivän hintatakuu'}},
-    {who:'a',s:'2026-11-26',e:'2026-12-31',t:'Anturi S4 – ennakkovaraus',ch:'Etusivu',real:true,f:{'Otsikko':'”Uusi anturi S4 nyt ennakkovarattavissa”','Kesto':'Havaittu 26.11., jatkuu toistaiseksi (loppu arvio)','Alennus':'Ei alennusta: S4 1 890 €, S4 HD 2 090 €','Huomio':'Kilpailija B:llä samat anturit 200–300 € halvemmalla'}},
-    {who:'b',s:'2026-11-23',e:'2026-11-30',t:'Black Friday 2026',ch:'Etusivu',real:true,f:{'Otsikko':'”Black Friday 23.–30.11.”','Kesto':'23.–30.11.2026','Alennus':'ALE −10…−40 %, 380 tuotetta','Tuotteet':'Painopiste vaatteissa','Keinot':'Hero-karuselli, kampanjamerkki tuotekuvissa'}},
-    {who:'c',s:'2026-11-26',e:'2026-11-29',t:'Black Week',ch:'Etusivu',real:true,f:{'Otsikko':'”Black Week”','Kesto':'Havaittu 26.11., lähtölaskuri 4 päivää → päättyy n. 29.11. Alkupäivä ei tiedossa.','Alennus':'Kategoriat −15…−30 %','Keinot':'Lähtölaskurit, yliviivatut ennen-hinnat, Supertarjoukset'}},
-    {who:'c',s:'2026-11-26',e:'2026-11-26',t:'Päivän tarjous: Jigi 14 cm',ch:'Etusivu',real:true,f:{'Tarjous':'Jigi 14 cm 110 g 12,90 € (A 18,90 €, B 19,90 €)','Kesto':'Yksi päivä, vaihtuu päivittäin'}},
-    {who:'c',s:'2026-11-26',e:'2026-12-08',t:'Elektroniikan joulutarjoukset',ch:'Etusivu',real:true,f:{'Kesto':'Havaittu 26.11., lähtölaskuri 13 päivää → päättyy n. 8.12.','Tuotteet':'Karttaplotteri 9″ 869 € (ennen 949 €), Kaikuluotain 7″ 379 € (ennen 419 €)'}},
-    {who:'c',s:'2026-11-24',e:'2026-11-24',t:'Uutiskirje: Black Week on täällä',ch:'Sähköposti',real:false,f:{'Aiherivi':'”Black Week on täällä – jopa −30 %”','Lähetetty':'ma 24.11.2026 klo 8.00','CTA':'”Katso kaikki tarjoukset”'}},
-    {who:'a',s:'2026-11-20',e:'2026-11-20',t:'Uutiskirje: ennakko kanta-asiakkaille',ch:'Sähköposti',real:false,f:{'Aiherivi':'”Kanta-asiakkaana pääset ostoksille ennen muita”','Lähetetty':'to 20.11.2026 klo 16.00'}},
-    {who:'b',s:'2026-11-14',e:'2026-11-14',t:'Uutiskirje: Joululahjaopas kalastajalle',ch:'Sähköposti',real:false,f:{'Aiherivi':'”Lahjaideoita kalastajalle alle 50 €”','Lähetetty':'pe 14.11.2026 klo 10.00'}},
-    {who:'b',s:'2026-12-01',e:'2026-12-23',t:'Lahjaksi-kampanja',ch:'Etusivu',real:false,f:{'Kesto':'1.–23.12.2026','Tuotteet':'Lahjaksi-valikko, monitoimityökalut, perhonsidontasetit'}},
+    {who:'ruoto',s:'2026-09-01',e:'2026-09-30',t:"Garmin-karttakorttikampanja",ch:'Etusivu',real:true,obs:"26.11. ja 4.12.",f:{"Lähde": "Etusivun alatunnisteen linkki ”Garmin karttakorttikampanja 1.–30.9.2026”", "Kesto": "1.–30.9.2026"}},
+    {who:'ruoto',s:'2026-11-01',e:'2026-11-30',t:"Black Friday -hinnat nyt Ruodossa",ch:'Etusivu',real:true,obs:"26.11.",f:{"Otsikko": "”Black Friday -hinnat nyt Ruodossa”", "Kesto": "Koko marraskuu (”marraskuun aikana”). Osio poistunut 4.12.", "Alennus": "Ei prosentteja etusivulla", "Keinot": "Niukkuus (”vain rajattu erä”), 30 päivän hintatakuu"}},
+    {who:'ruoto',s:'2026-11-26',e:'2026-12-03',t:"Livescope 2 – ennakkovaraus",ch:'Etusivu',real:true,obs:"26.11.",f:{"Otsikko": "”Garmin Livescope 2 – uutuudet nyt ennakkovarattavissa”", "Hinnat": "LVS44 2 199 €, LVS42HD 2 299 €"}},
+    {who:'ruoto',s:'2026-12-04',e:'2026-12-31',t:"Livescope 2 – nyt myynnissä",ch:'Etusivu',real:true,obs:"4.12.",f:{"Otsikko": "”Garmin Livescope 2 – uutuudet nyt myynnissä”", "Hinnat": "LVS44 2 229 €, LVS42HD 2 239 €", "Kesto": "Havaittu 4.12., loppu ei tiedossa"}},
+    {who:'ruoto',s:'2026-12-04',e:'2026-12-24',t:"Joululahjat",ch:'Etusivu',real:true,obs:"4.12.",f:{"Keinot": "JOULULAHJAT ensimmäisenä päävalikossa", "Kesto": "Havaittu 4.12., loppu arvio (jouluaatto)"}},
+    {who:'kurre',s:'2026-11-23',e:'2026-11-30',t:"Black Friday 2026",ch:'Etusivu',real:true,obs:"26.11.",f:{"Otsikko": "”Black Friday 2026 | 23.11–30.11”", "Alennus": "ALE −15…−50 %, 499 tuotetta", "Tuotteet": "Painopiste vaatteissa: Fjällräven, Westin, Svartzonker"}},
+    {who:'kurre',s:'2026-12-04',e:'2026-12-31',t:"Fjällräven talvivaatteet",ch:'Etusivu',real:true,obs:"4.12.",f:{"Otsikko": "”Fjällräven talvivaatteet – pysy lämpimänä tyylillä”", "Kesto": "Havaittu 4.12., loppu ei tiedossa", "Alennus": "Ei alennusta herossa"}},
+    {who:'kurre',s:'2026-11-26',e:'2026-12-24',t:"Lahjaksi-valikko",ch:'Etusivu',real:true,obs:"26.11. ja 4.12.",f:{"Keinot": "Lahjaksi omana päävalikon kohtana", "Kesto": "Loppu arvio (jouluaatto)"}},
+    {who:'soder',s:'2026-11-26',e:'2026-12-08',t:"Black Week",ch:'Etusivu',real:true,obs:"26.11. ja 4.12.",f:{"Otsikko": "”Black Week”", "Kesto": "Käynnissä 26.11. ja yhä 4.12. Tuotekorttien laskuri näytti molempina päivinä 4 päivää, joten loppu on arvio.", "Alennus": "Kategoriat −15…−30 %", "Keinot": "Lähtölaskurit, yliviivatut ennen-hinnat, Superdeals"}},
+    {who:'soder',s:'2026-11-26',e:'2026-11-26',t:"Deal of the Day: Strike Pro Guppie",ch:'Etusivu',real:true,obs:"26.11.",f:{"Tarjous": "Strike Pro Guppie 13,5 cm 15,90 € (Ruoto 21,99 €, Kurre 23,90 €)"}},
+    {who:'soder',s:'2026-12-04',e:'2026-12-04',t:"Deal of the Day: OGP Seatrout Box",ch:'Etusivu',real:true,obs:"4.12.",f:{"Tarjous": "OGP Seatrout Anglers Surprise Box 18,90 € (ennen 46,90 €, −60 %)"}},
+    {who:'soder',s:'2026-11-26',e:'2026-12-17',t:"Garmin Holiday Deals",ch:'Etusivu',real:true,obs:"26.11. ja 4.12.",f:{"Tuotteet": "GPSMAP 923 1 279 € (ennen 1 549 €). Echomap UHD2 92sv 26.11. 989 €, 4.12. 1 089 €.", "Kesto": "Laskuri näytti 13 päivää sekä 26.11. että 4.12., joten loppu on arvio."}},
+    {who:'soder',s:'2026-12-04',e:'2026-12-19',t:"Mega Deal",ch:'Etusivu',real:true,obs:"4.12.",f:{"Keinot": "”Mega Deal!” -laskurit 15–16 päivää, mm. Westin Ricky The Roach Limited Edition alk. 11,90 € (ennen 23,90 €)"}},
+    {who:'baits',s:'2026-12-04',e:'2026-12-24',t:"Lahjakortti joululahjaksi",ch:'Etusivu',real:true,obs:"4.12.",f:{"Otsikko": "”Anna valinnanvaraa lahjaksi – Baits.fi-lahjakortilla saaja valitsee itse suosikkinsa!”", "Kesto": "Havaittu 4.12., loppu arvio"}},
+    {who:'baits',s:'2026-12-04',e:'2026-12-31',t:"Väinö Ice Lodge -pilkkiteltat",ch:'Etusivu',real:true,obs:"4.12.",f:{"Hinnat": "Malli 600 749 €, malli 800 799 €", "Kesto": "Havaittu 4.12., loppu ei tiedossa"}},
+    {who:'baits',s:'2026-12-04',e:'2026-12-31',t:"Pro-vakuumipussit: 5 kpl = −25 %",ch:'Etusivu',real:true,obs:"4.12.",f:{"Alennus": "Osta vähintään 5 kpl = −25 %", "Kesto": "Havaittu 4.12., loppu ei tiedossa"}},
+    {who:'baits',s:'2026-12-04',e:'2026-12-31',t:"Robota RV1 rahtivapaasti",ch:'Etusivu',real:true,obs:"4.12.",f:{"Tarjous": "Robota RV1 -kenttävannesaha 3 490 €, toimitus 0 € koko Suomeen", "Kesto": "Havaittu 4.12., loppu ei tiedossa"}},
+    {who:'baits',s:'2026-12-04',e:'2026-12-31',t:"Pilkkiteltta erikoishintaan",ch:'Etusivu',real:true,obs:"4.12.",f:{"Tarjous": "Scandinavian Tackle Orange 1 -pilkkiteltta 109 € (ennen 169 €, −36 %)", "Kesto": "Havaittu 4.12., loppu ei tiedossa"}},
     {who:'oma',s:'2026-09-14',e:'2026-09-27',t:'Oma: Syksyn petokalaviikot',ch:'Verkkokauppa',real:false,f:{'Alennus':'−20 % vieheistä','Tuotteet':'Hauki- ja kuhavieheet'}},
     {who:'oma',s:'2026-11-24',e:'2026-11-30',t:'Oma: Black Friday',ch:'Verkkokauppa',real:false,f:{'Alennus':'−15…−40 %','Tuotteet':'Kelat, luotaimet, vaatteet'}},
     {who:'oma',s:'2026-11-27',e:'2026-11-27',t:'Oma uutiskirje: Black Friday',ch:'Sähköposti',real:false,f:{'Aiherivi':'”Black Friday alkoi – parhaat tarjoukset kalastajalle”'}},
     {who:'oma',s:'2026-12-01',e:'2026-12-24',t:'Oma: Joulukalenteri',ch:'Verkkokauppa',real:false,f:{'Alennus':'Päivän luukku, vaihtuva tarjous','Tuotteet':'Joka päivä eri tuote'}},
-    // 2025 (esimerkki, vertailua varten)
-    {who:'a',s:'2025-11-01',e:'2025-11-30',t:'Musta marraskuu 2025',ch:'Etusivu',real:false,f:{'Kesto':'Koko marraskuu 2025'}},
-    {who:'b',s:'2025-11-24',e:'2025-12-01',t:'Black Friday 2025',ch:'Etusivu',real:false,f:{'Kesto':'24.11.–1.12.2025'}},
-    {who:'c',s:'2025-11-21',e:'2025-11-30',t:'Black Week 2025',ch:'Etusivu',real:false,f:{'Kesto':'21.–30.11.2025'}},
-    {who:'c',s:'2025-12-01',e:'2025-12-01',t:'Cyber Monday 2025',ch:'Sähköposti',real:false,f:{'Aiherivi':'”Cyber Monday – viimeinen mahdollisuus”'}},
     {who:'oma',s:'2025-11-27',e:'2025-12-01',t:'Oma: Black Friday 2025',ch:'Verkkokauppa',real:false,f:{'Alennus':'−15…−30 %'}},
     {who:'oma',s:'2025-12-01',e:'2025-12-24',t:'Oma: Joulukalenteri 2025',ch:'Verkkokauppa',real:false,f:{}},
-    // Vuoden muut kampanjat (esimerkki): talvi, kevät, kesä ja syksy
-    {who:'a',s:'2026-01-02',e:'2026-01-18',t:"Tammikuun ale",ch:'Etusivu',real:false,f:{"Alennus": "−20…−50 %", "Tuotteet": "Talvivaatteet ja joulun jäännöserät"}},
-    {who:'b',s:'2026-01-10',e:'2026-02-28',t:"Pilkkikausi alkaa",ch:'Etusivu',real:false,f:{"Alennus": "Pilkkipaketit −15 %", "Tuotteet": "Pilkit, kairat, pilkkivavat, jäänaskalit"}},
-    {who:'c',s:'2026-01-15',e:'2026-01-15',t:"Uutiskirje: Talven pilkkiopas",ch:'Sähköposti',real:false,f:{"Aiherivi": "”Näin onnistut pilkillä – 10 vinkkiä”", "CTA": "”Lue opas”"}},
-    {who:'c',s:'2026-02-02',e:'2026-02-15',t:"Talvikalastusviikot",ch:'Etusivu',real:false,f:{"Alennus": "−20 % talvikalastukseen", "Keinot": "Lähtölaskuri, päivän tarjous"}},
     {who:'oma',s:'2026-01-05',e:'2026-01-25',t:"Oma: Alennusmyynti",ch:'Verkkokauppa',real:false,f:{"Alennus": "−30…−60 %", "Tuotteet": "Vaatteet ja edellisen kauden kelat"}},
     {who:'oma',s:'2026-02-09',e:'2026-02-22',t:"Oma: Pilkkiviikot",ch:'Verkkokauppa',real:false,f:{"Alennus": "−15 % pilkkitarvikkeista"}},
-    {who:'a',s:'2026-02-14',e:'2026-02-14',t:"Ystävänpäivä: lahjakortti +10 %",ch:'Sähköposti',real:false,f:{"Aiherivi": "”Anna kalakaverille lahjakortti – saat 10 % kaupan päälle”"}},
-    {who:'a',s:'2026-03-01',e:'2026-03-31',t:"Kevätkauden uutuudet",ch:'Etusivu',real:false,f:{"Tuotteet": "Uudet vavat ja kelat, perhokalastuksen uutuudet", "Alennus": "Ei alennusta, uutuusnosto"}},
-    {who:'b',s:'2026-03-14',e:'2026-03-29',t:"Perhokalastuskausi",ch:'Etusivu',real:false,f:{"Alennus": "Perhosiimat −20 %", "Tuotteet": "Perhovavat, siimat, sidontatarvikkeet"}},
-    {who:'c',s:'2026-03-20',e:'2026-04-05',t:"Spring Sale",ch:'Etusivu',real:false,f:{"Alennus": "−15…−35 %", "Huomio": "Englanninkielinen kampanjanimi"}},
     {who:'oma',s:'2026-03-16',e:'2026-03-29',t:"Oma: Kevään perhokalastus",ch:'Verkkokauppa',real:false,f:{"Alennus": "−20 % perhoista"}},
-    {who:'b',s:'2026-04-02',e:'2026-04-06',t:"Pääsiäistarjoukset",ch:'Etusivu',real:false,f:{"Alennus": "−10 % kaikesta", "Keinot": "Koodi verkkokauppaan"}},
-    {who:'a',s:'2026-04-16',e:'2026-04-16',t:"Uutiskirje: Jäidenlähtö ja rantakalastus",ch:'Sähköposti',real:false,f:{"Aiherivi": "”Jäät lähtivät – nyt rannalle!”"}},
-    {who:'c',s:'2026-04-20',e:'2026-05-10',t:"Veneilykausi",ch:'Etusivu',real:false,f:{"Alennus": "Elektroniikka −10…−25 %", "Tuotteet": "Luotaimet, karttaplotterit, sähkömoottorit"}},
     {who:'oma',s:'2026-04-27',e:'2026-05-10',t:"Oma: Veneilijän kevät",ch:'Verkkokauppa',real:false,f:{"Alennus": "−15 % veneilytarvikkeista"}},
-    {who:'a',s:'2026-05-01',e:'2026-05-01',t:"Vappukampanja: ilmainen toimitus",ch:'Etusivu',real:false,f:{"Alennus": "Ilmainen toimitus kaikkiin tilauksiin"}},
-    {who:'b',s:'2026-05-25',e:'2026-06-07',t:"Haukijahti",ch:'Etusivu',real:false,f:{"Tuotteet": "Haukivieheet, perukkeet, kahvat", "Alennus": "Osta 3 maksa 2"}},
-    {who:'a',s:'2026-06-01',e:'2026-06-21',t:"Kesäkauden avaus",ch:'Etusivu',real:false,f:{"Alennus": "−20 % kesävaatteista", "Tuotteet": "Kalastusliivit, aurinkolasit, hyttyssuojat"}},
-    {who:'c',s:'2026-06-08',e:'2026-06-28',t:"Midsommar Deals",ch:'Etusivu',real:false,f:{"Alennus": "−15…−40 %", "Keinot": "Päivän tarjous, lähtölaskuri"}},
     {who:'oma',s:'2026-06-15',e:'2026-06-28',t:"Oma: Juhannus",ch:'Verkkokauppa',real:false,f:{"Alennus": "−20 % mökkikalastukseen"}},
     {who:'oma',s:'2026-06-18',e:'2026-06-18',t:"Oma uutiskirje: Juhannuksen kalavinkit",ch:'Sähköposti',real:false,f:{"Aiherivi": "”Juhannuksen 5 varmaa kalapaikkaa”"}},
-    {who:'b',s:'2026-06-22',e:'2026-07-12',t:"Lomakalastajan paketit",ch:'Etusivu',real:false,f:{"Tuotteet": "Aloittelijan virvelisetit ja lasten vavat", "Alennus": "Setit alk. 39 €"}},
-    {who:'a',s:'2026-07-01',e:'2026-07-31',t:"Heinäkuun kesäale",ch:'Etusivu',real:false,f:{"Alennus": "Satoja tuotteita, ei prosentteja", "Keinot": "Rajattu erä"}},
-    {who:'c',s:'2026-07-06',e:'2026-07-06',t:"Uutiskirje: Summer Sale −50 %",ch:'Sähköposti',real:false,f:{"Aiherivi": "”Summer Sale – jopa −50 %”"}},
-    {who:'c',s:'2026-07-06',e:'2026-07-26',t:"Summer Sale",ch:'Etusivu',real:false,f:{"Alennus": "−20…−50 %"}},
     {who:'oma',s:'2026-07-13',e:'2026-08-02',t:"Oma: Kesäale",ch:'Verkkokauppa',real:false,f:{"Alennus": "−20…−50 %"}},
-    {who:'b',s:'2026-08-01',e:'2026-08-16',t:"Rapukausi",ch:'Etusivu',real:false,f:{"Tuotteet": "Rapumerdat, rapukattilat, juhlatarvikkeet", "Alennus": "Merrat 3 kpl −20 %"}},
-    {who:'a',s:'2026-08-10',e:'2026-08-23',t:"Kesän loppuunmyynti",ch:'Etusivu',real:false,f:{"Alennus": "−30…−60 %", "Tuotteet": "Kesävaatteet ja kesän mallisto"}},
-    {who:'c',s:'2026-08-17',e:'2026-08-31',t:"Back to Fishing",ch:'Etusivu',real:false,f:{"Alennus": "−15 % syksyn vieheistä"}},
-    {who:'b',s:'2026-09-07',e:'2026-09-27',t:"Syksyn petokalakausi",ch:'Etusivu',real:false,f:{"Alennus": "Jigit ja vaaput −20 %", "Tuotteet": "Kuha- ja haukivieheet"}},
-    {who:'c',s:'2026-09-14',e:'2026-09-14',t:"Uutiskirje: Syksyn jigiopas",ch:'Sähköposti',real:false,f:{"Aiherivi": "”Syksyn parhaat jigit kuhalle”"}},
-    {who:'c',s:'2026-10-01',e:'2026-10-18',t:"Lokakuun luotainviikot",ch:'Etusivu',real:false,f:{"Alennus": "Luotaimet −10…−20 %", "Tuotteet": "Kaikuluotaimet ja anturit"}},
-    {who:'a',s:'2026-10-05',e:'2026-10-25',t:"Metsästys- ja kalastussyksy",ch:'Etusivu',real:false,f:{"Tuotteet": "Maastovaatteet, otsalamput, kahluuhousut", "Alennus": "−15 %"}},
     {who:'oma',s:'2026-10-12',e:'2026-10-25',t:"Oma: Luotainviikot",ch:'Verkkokauppa',real:false,f:{"Alennus": "−10 % luotaimista, ilmainen asennusohje"}},
-    {who:'b',s:'2026-10-26',e:'2026-11-08',t:"Talvivarusteet esiin",ch:'Etusivu',real:false,f:{"Tuotteet": "Untuvatakit, kengät, pipot", "Alennus": "Ei alennusta, kausinosto"}},
-    {who:'b',s:'2026-10-30',e:'2026-10-30',t:"Uutiskirje: Black Friday tulee",ch:'Sähköposti',real:false,f:{"Aiherivi": "”Merkitse kalenteriin: Black Friday 23.11.”"}},
-    {who:'a',s:'2025-01-02',e:'2025-01-19',t:"Tammikuun ale 2025",ch:'Etusivu',real:false,f:{"Alennus": "−20…−50 %"}},
-    {who:'b',s:'2025-01-13',e:'2025-02-23',t:"Pilkkikausi 2025",ch:'Etusivu',real:false,f:{"Alennus": "Pilkkipaketit −10 %"}},
-    {who:'c',s:'2025-03-24',e:'2025-04-06',t:"Spring Sale 2025",ch:'Etusivu',real:false,f:{"Alennus": "−15…−30 %"}},
-    {who:'a',s:'2025-03-01',e:'2025-03-31',t:"Kevätkauden uutuudet 2025",ch:'Etusivu',real:false,f:{}},
     {who:'oma',s:'2025-03-17',e:'2025-03-30',t:"Oma: Kevään perhokalastus 2025",ch:'Verkkokauppa',real:false,f:{"Alennus": "−15 % perhoista"}},
-    {who:'c',s:'2025-06-09',e:'2025-06-22',t:"Midsommar Deals 2025",ch:'Etusivu',real:false,f:{"Alennus": "−15…−30 %"}},
-    {who:'a',s:'2025-06-02',e:'2025-06-22',t:"Kesäkauden avaus 2025",ch:'Etusivu',real:false,f:{}},
     {who:'oma',s:'2025-06-16',e:'2025-06-29',t:"Oma: Juhannus 2025",ch:'Verkkokauppa',real:false,f:{"Alennus": "−15 %"}},
-    {who:'b',s:'2025-08-01',e:'2025-08-17',t:"Rapukausi 2025",ch:'Etusivu',real:false,f:{}},
-    {who:'c',s:'2025-07-07',e:'2025-07-27',t:"Summer Sale 2025",ch:'Etusivu',real:false,f:{"Alennus": "−20…−40 %"}},
     {who:'oma',s:'2025-07-14',e:'2025-08-03',t:"Oma: Kesäale 2025",ch:'Verkkokauppa',real:false,f:{"Alennus": "−20…−40 %"}},
-    {who:'b',s:'2025-09-08',e:'2025-09-28',t:"Syksyn petokalakausi 2025",ch:'Etusivu',real:false,f:{}},
-    {who:'oma',s:'2025-10-13',e:'2025-10-26',t:"Oma: Luotainviikot 2025",ch:'Verkkokauppa',real:false,f:{}},
-    {who:'a',s:'2025-10-06',e:'2025-10-26',t:"Metsästys- ja kalastussyksy 2025",ch:'Etusivu',real:false,f:{}}
+    {who:'oma',s:'2025-10-13',e:'2025-10-26',t:"Oma: Luotainviikot 2025",ch:'Verkkokauppa',real:false,f:{}}
   ];
   C.forEach(function(c,i){c.id=i;});
-  var DAY=864e5, TODAY=Date.UTC(2026,10,26);
+  var DAY=864e5, TODAY=Date.UTC(2026,11,4);
   function P(d){var a=d.split('-');return Date.UTC(+a[0],+a[1]-1,+a[2]);}
   function F(t){var d=new Date(t);return d.getUTCDate()+'.'+(d.getUTCMonth()+1)+'.'+d.getUTCFullYear();}
   function shiftY(t,y){var d=new Date(t);return Date.UTC(d.getUTCFullYear()+y,d.getUTCMonth(),d.getUTCDate());}
@@ -134,7 +97,7 @@
   function show(c){
     sel=c.id;var d=$('c-detail');d.hidden=false;d.style.setProperty('--c',WHO[c.who].c);
     var f=Object.assign({'Kilpailija':WHO[c.who].n,'Kanava':c.ch,'Ajankohta':F(P(c.s))+(c.s!==c.e?' – '+F(P(c.e)):'')},c.f);
-    d.innerHTML='<span class="badge '+(c.real?'real">Havainto 26.11.':'demo">Esimerkki')+'</span><h4>'+c.t+'</h4><dl>'+Object.keys(f).map(function(k){return '<dt>'+k+'</dt><dd>'+f[k]+'</dd>';}).join('')+'</dl>';
+    d.innerHTML='<span class="badge '+(c.real?'real">Kerätty '+c.obs:'demo">Esimerkki')+'</span><h4>'+c.t+'</h4><dl>'+Object.keys(f).map(function(k){return '<dt>'+k+'</dt><dd>'+f[k]+'</dd>';}).join('')+'</dl>';
     render(true);
   }
 

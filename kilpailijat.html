@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kilpailijat · Kilpailijavertailu</title>
-<meta name="description" content="Seurattavat kuvitteelliset kilpailijat A, B ja C.">
+<meta name="description" content="Seurattavat kilpailijat: Ruoto, Kurre, Söder Sportfiske ja Baits. Uuden kilpailijan voi lisätä sivulla.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
@@ -14,7 +14,7 @@
 <header class="top">
   <div class="wrap">
     <a class="brandlink" href="index.html"><strong>Kilpailijavertailu</strong></a>
-    <span class="updated">Päivitetty <time datetime="2026-11-26T07:20+02:00">26.11.2026 klo 7.20</time></span>
+    <span class="updated">Päivitetty <time datetime="2026-12-04T20:30+02:00">4.12.2026 klo 20.30</time></span>
     <button type="button" class="navtoggle" aria-expanded="false" aria-controls="navlist"><span aria-hidden="true">☰</span> Valikko</button>
     <nav class="mainnav" aria-label="Päävalikko">
       <ul id="navlist">
@@ -25,9 +25,10 @@
           <button type="button" class="subtoggle active" aria-expanded="false" aria-controls="sub-kilp">Kilpailijat <span aria-hidden="true">▾</span></button>
           <ul class="sub" id="sub-kilp">
             <li><a href="kilpailijat.html" class="active" aria-current="page">Kaikki kilpailijat</a></li>
-            <li><a href="kilpailija-a.html"><span class="dot" style="background:var(--ka)"></span>Kilpailija A</a></li>
-            <li><a href="kilpailija-b.html"><span class="dot" style="background:var(--kb)"></span>Kilpailija B</a></li>
-            <li><a href="kilpailija-c.html"><span class="dot" style="background:var(--kc)"></span>Kilpailija C</a></li>
+            <li><a href="ruoto.html"><span class="dot" style="background:var(--ruoto)"></span>Ruoto</a></li>
+            <li><a href="kurre.html"><span class="dot" style="background:var(--kurre)"></span>Kurre</a></li>
+            <li><a href="soder.html"><span class="dot" style="background:var(--soder)"></span>Söder Sportfiske</a></li>
+            <li><a href="baits.html"><span class="dot" style="background:var(--baits)"></span>Baits</a></li>
           </ul>
         </li>
         <li><a href="hintavertailu.html">Hintavertailu</a></li>
@@ -39,42 +40,62 @@
 </header>
 
 <main class="wrap" id="top">
-  <p class="fiction-note">Esimerkkisivusto: kaikki kaupat, tuotteet, hinnat ja kampanjat ovat keksittyjä.</p>
   <p class="crumbs"><a href="index.html">Etusivu</a> › Kilpailijat</p>
   <section id="kilpailijat">
     <h1>Kilpailijat</h1>
-    <p class="lede">Seurannassa on kolme kuvitteellista kalastusvälineiden verkkokauppaa. Jokaisen kohdalla on etusivun havainnekuvat ja kampanja-analyysi.</p>
-    <div class="complist">
-      <div class="compcard" style="--c:var(--ka)">
-        <h3><span class="dot" style="background:var(--ka)"></span>Kilpailija A</h3>
-        <p class="note">Valtakunnallinen kalastus- ja eräliike: 5 myymälää ja noin 40 000 tuotetta.</p>
-        <p><b>Kampanja:</b> Musta marraskuu koko kuun ilman prosentteja. Anturi S4 on kilpailijoita 140–300 € kalliimpi.</p>
-        <div class="links"><a href="kilpailija-a.html">Katso analyysi</a></div>
+    <p class="lede">Seurannassa on neljä kalastusvälineiden verkkokauppaa. Jokaisen kohdalla on etusivun kuvakaappaukset, kampanja-analyysi ja linkki kauppaan.</p>
+    <div class="complist" id="complist">
+      <div class="compcard" style="--c:var(--ruoto)">
+        <h3><span class="dot" style="background:var(--ruoto)"></span>Ruoto</h3>
+        <p class="note">Kotimainen kalastuksen, metsästyksen ja urheiluammunnan erikoisliike.</p>
+        <p><b>Kampanja:</b> Black Friday päättyi, nyt jouluteema. Livescope 2 siirtyi myyntiin.</p>
+        <div class="links"><a href="ruoto.html">Katso analyysi</a><a href="https://www.ruoto.fi/" rel="noopener" target="_blank">ruoto.fi ↗</a></div>
       </div>
-      <div class="compcard" style="--c:var(--kb)">
-        <h3><span class="dot" style="background:var(--kb)"></span>Kilpailija B</h3>
-        <p class="note">Alueellinen erä- ja kalastusliike: verkkokauppa ja yksi myymälä.</p>
-        <p><b>Kampanja:</b> Black Friday 23.–30.11., alennukset painottuvat vaatteisiin. Halvin reaaliaikaluotaimen antureissa.</p>
-        <div class="links"><a href="kilpailija-b.html">Katso analyysi</a></div>
+      <div class="compcard" style="--c:var(--kurre)">
+        <h3><span class="dot" style="background:var(--kurre)"></span>Kurre</h3>
+        <p class="note">Vaasalainen erä- ja kalastusalan erikoisliike.</p>
+        <p><b>Kampanja:</b> Black Friday 23.–30.11. päättyi. Nosti Livescope 2 -hinnat 18–20 %.</p>
+        <div class="links"><a href="kurre.html">Katso analyysi</a><a href="https://www.kurre.fi/fi/" rel="noopener" target="_blank">kurre.fi ↗</a></div>
       </div>
-      <div class="compcard" style="--c:var(--kc)">
-        <h3><span class="dot" style="background:var(--kc)"></span>Kilpailija C</h3>
-        <p class="note">Pohjoismainen verkkokauppa, jolla on suomenkielinen kauppa. Noin 35 000 tuotetta ja asiakasarvio 4,6/5.</p>
-        <p><b>Kampanja:</b> Black Week, päivän tarjous ja lähtölaskurit. Halvin 5 tuotteessa 8:sta.</p>
-        <div class="links"><a href="kilpailija-c.html">Katso analyysi</a></div>
+      <div class="compcard" style="--c:var(--soder)">
+        <h3><span class="dot" style="background:var(--soder)"></span>Söder Sportfiske</h3>
+        <p class="note">Tukholmalainen Söder Sportfiske AB.</p>
+        <p><b>Kampanja:</b> Black Week jatkuu 4.12., päivän diili ja lähtölaskurit. Halvin Livescope 2 -antureissa.</p>
+        <div class="links"><a href="soder.html">Katso analyysi</a><a href="https://www.sportfishtackle.fi/" rel="noopener" target="_blank">sportfishtackle.fi ↗</a></div>
       </div>
+      <div class="compcard" style="--c:var(--baits)">
+        <h3><span class="dot" style="background:var(--baits)"></span>Baits</h3>
+        <p class="note">Baits.fi (Tuontirengas Oy) kutsuu itseään ”koko kansan tavarataloksi”.</p>
+        <p><b>Kampanja:</b> Talvikalastus, omat merkit Väinö ja Robota. Halvin Tatula TWS 300:ssa.</p>
+        <div class="links"><a href="baits.html">Katso analyysi</a><a href="https://www.baits.fi/" rel="noopener" target="_blank">baits.fi ↗</a></div>
+      </div>
+    </div>
+
+    <h2 id="lisaa">Lisää kilpailija</h2>
+    <p class="lede">Lisää uusi kauppa seurantalistalle. Lisäys näkyy heti tällä sivulla tässä selaimessa. Jotta se tulee seurantaan pysyvästi ja kaikille, lähetä se ylläpitoon napilla, joka avaa valmiiksi täytetyn ilmoituksen GitHubiin.</p>
+    <form id="addcomp" class="addform" novalidate>
+      <label>Kaupan nimi <input name="nimi" required maxlength="60" autocomplete="off"></label>
+      <label>Verkko-osoite <input name="url" type="url" required placeholder="https://www.esimerkki.fi/" autocomplete="off"></label>
+      <label class="wide">Miksi seurataan? <textarea name="huom" rows="2" maxlength="300" placeholder="Esim. halvin luotaimissa, vahva talvikalastuksessa"></textarea></label>
+      <p class="formerr" id="addcomp-err" role="alert" hidden></p>
+      <div class="formbtns"><button type="submit">Lisää kilpailija</button></div>
+    </form>
+    <div id="added" hidden>
+      <h3>Lisätyt kilpailijat</h3>
+      <div class="complist" id="addedlist"></div>
     </div>
   </section>
 
   <nav class="pager" aria-label="Sivut">
     <a class="prev" href="kehitysideat.html"><small>← Edellinen</small><b>Kehitysideat</b></a>
-    <a class="next" href="kilpailija-a.html"><small>Seuraava →</small><b>Kilpailija A</b></a>
+    <a class="next" href="ruoto.html"><small>Seuraava →</small><b>Ruoto</b></a>
   </nav>
 
-  <footer>Koottu 26.11.2026. Kaikki kaupat, tuotteet, hinnat ja kampanjat ovat keksittyjä esimerkkejä.</footer>
+  <footer>Koottu 26.11.2026, päivitetty 4.12.2026. Lähteet: <a href="https://www.ruoto.fi/" rel="noopener">ruoto.fi</a>, <a href="https://www.kurre.fi/fi/" rel="noopener">kurre.fi</a>, <a href="https://www.sportfishtackle.fi/" rel="noopener">sportfishtackle.fi</a>, <a href="https://www.baits.fi/" rel="noopener">baits.fi</a>.</footer>
 </main>
 
 <dialog id="lb"><img alt=""></dialog>
 <script src="assets/site.js"></script>
+<script src="assets/kilpailijat.js"></script>
 </body>
 </html>
