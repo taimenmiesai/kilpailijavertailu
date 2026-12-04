@@ -63,8 +63,7 @@ for h in re.findall(r'href="[^"]*?/collections/([a-z0-9\-]+)', navhtml):
         valikko.append(h)
 for c in kok:
     c["valikossa"] = c["handle"] in valikko
-open("data/valikko-debug.txt", "w").write("header %d, nav-osiot %d, valikon kokoelmia %d\n%s" % (
-    len(m.group(0)) if m else 0, len(navhtml), len(valikko), "\n".join(valikko)))
+print("valikossa", len(valikko), "kokoelmaa")
 
 path = "data/kokoelmat.json"
 old = json.load(open(path, encoding="utf-8")) if os.path.exists(path) else {}

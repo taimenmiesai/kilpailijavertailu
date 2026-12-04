@@ -248,3 +248,24 @@ main > section:first-of-type > h1:first-child{margin-top:8px}
 .compcard.added{border-top-style:dashed}
 .linkbtn{background:none;border:0;padding:0;font:inherit;color:var(--muted);text-decoration:underline;cursor:pointer}
 @media (max-width:600px){.addform{grid-template-columns:1fr}}
+/* Seurattavat kokoelmat */
+.kokbar{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:flex-end;margin:16px 0 8px}
+.kokhaku{display:flex;flex-direction:column;gap:4px;font-size:14px;font-weight:600;flex:1 1 260px;max-width:420px}
+.kokhaku input{font:400 15px/1.4 "Open Sans",system-ui,sans-serif;padding:8px 10px;border:1px solid var(--border);border-radius:6px;background:var(--surface);color:var(--text)}
+.kokcb{display:flex;gap:6px;align-items:center;font-size:14px;cursor:pointer}
+.kokcount{font-size:14px;color:var(--muted)}
+.kokcount b{color:var(--text)}
+.koklist{list-style:none;margin:8px 0 24px;padding:0;columns:2 320px;column-gap:24px}
+.koklist li{break-inside:avoid;display:flex;gap:8px;align-items:center;padding:6px 8px;border-radius:6px;font-size:15px}
+.koklist li.on{background:var(--good-soft)}
+.koklist li input{width:18px;height:18px;accent-color:var(--accent);flex:none;margin:0}
+.koklist li label{cursor:pointer;flex:1 1 auto;min-width:0}
+.koklist .kokn{font-size:12px;color:var(--muted);white-space:nowrap}
+.koklist a{text-decoration:none;font-size:13px}
+.koklist .empty{color:var(--muted)}
+.kokbadge{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.03em;color:var(--good);white-space:nowrap}
+.kokbadge.oma{color:var(--accent)}
+.btnlink{display:inline-block;padding:9px 16px;border-radius:6px;background:var(--dark);color:#fff!important;text-decoration:none;font-weight:600}
+.btnlink:hover{background:var(--accent)}
+@media (min-width:1001px){header.top .updated{display:none}}
+@media (min-width:1001px) and (max-width:1120px){#navlist a,.subtoggle{padding:9px 7px}}
