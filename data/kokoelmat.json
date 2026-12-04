@@ -1,0 +1,2900 @@
+{
+ "haettu": "2026-12-04",
+ "lahde": "https://happyangler.com/fi",
+ "uudet": [],
+ "poistuneet": [],
+ "kokoelmat": [
+  {
+   "handle": "13-fishing",
+   "nimi": "13 Fishing",
+   "tuotteita": 49,
+   "paivitetty": "2026-12-03"
+  },
+  {
+   "handle": "1852-marine",
+   "nimi": "1852 Marine",
+   "tuotteita": 90,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "abu-garcia",
+   "nimi": "Abu Garcia",
+   "tuotteita": 543,
+   "paivitetty": "2026-12-04"
+  },
+  {
+   "handle": "abu-garcia-kelat-vavat-ja-setit",
+   "nimi": "Abu Garcia kelat, vavat ja setit",
+   "tuotteita": 188,
+   "paivitetty": "2026-12-04"
+  },
+  {
+   "handle": "ahkiot",
+   "nimi": "Ahkiot",
+   "tuotteita": 3,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "ahti",
+   "nimi": "Ahti",
+   "tuotteita": 10,
+   "paivitetty": "2026-11-12"
+  },
+  {
+   "handle": "suosituimmat-ahvenvieheet",
+   "nimi": "Ahvenvieheet",
+   "tuotteita": 469,
+   "paivitetty": "2026-12-04"
+  },
+  {
+   "handle": "airmar",
+   "nimi": "Airmar",
+   "tuotteita": 3,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "ale-yli-1500-tuotetta-alehinnoin",
+   "nimi": "ALE - Satoja tuotteita alehinnoin!",
+   "tuotteita": 0,
+   "paivitetty": "2026-05-26"
+  },
+  {
+   "handle": "alv-13-5",
+   "nimi": "ALV 13,5",
+   "tuotteita": 21,
+   "paivitetty": "2026-12-03"
+  },
+  {
+   "handle": "ankkurit-ja-kiinnitystarvikkeet",
+   "nimi": "Ankkurit ja kiinnitystarvikkeet",
+   "tuotteita": 15,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "anturitelineet",
+   "nimi": "Anturitelineet",
+   "tuotteita": 31,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "aqua-marina",
+   "nimi": "Aqua Marina",
+   "tuotteita": 24,
+   "paivitetty": "2026-11-30"
+  },
+  {
+   "handle": "aqua-spy",
+   "nimi": "Aqua Spy",
+   "tuotteita": 4,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "aquasure",
+   "nimi": "Aquasure",
+   "tuotteita": 1,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "arctic-marine",
+   "nimi": "Arctic Marine",
+   "tuotteita": 23,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "arctic-prowear",
+   "nimi": "Arctic Prowear",
+   "tuotteita": 2,
+   "paivitetty": "2026-11-16"
+  },
+  {
+   "handle": "artekno",
+   "nimi": "Artekno",
+   "tuotteita": 16,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "asso",
+   "nimi": "Asso",
+   "tuotteita": 2,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "aurinkolasit",
+   "nimi": "Aurinkolasit",
+   "tuotteita": 121,
+   "paivitetty": "2026-12-04"
+  },
+  {
+   "handle": "autopilotit",
+   "nimi": "Autopilotit",
+   "tuotteita": 19,
+   "paivitetty": "2026-12-04"
+  },
+  {
+   "handle": "avajaistarjoukset",
+   "nimi": "AVAJAISTARJOUKSET - Happy Angler uudistui!",
+   "tuotteita": 0,
+   "paivitetty": "2026-05-26"
+  },
+  {
+   "handle": "avokelasetit",
+   "nimi": "Avokelasetit",
+   "tuotteita": 120,
+   "paivitetty": "2026-12-04"
+  },
+  {
+   "handle": "avokelat",
+   "nimi": "Avokelat",
+   "tuotteita": 167,
+   "paivitetty": "2026-12-04"
+  },
+  {
+   "handle": "avokelavavat",
+   "nimi": "Avokelavavat",
+   "tuotteita": 422,
+   "paivitetty": "2026-12-04"
+  },
+  {
+   "handle": "ax4",
+   "nimi": "AX4",
+   "tuotteita": 9,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "b52",
+   "nimi": "B52",
+   "tuotteita": 20,
+   "paivitetty": "2026-12-04"
+  },
+  {
+   "handle": "baitrunner-ja-kelaonkikelat",
+   "nimi": "Baitrunner ja kelaonkikelat",
+   "tuotteita": 65,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "baltic",
+   "nimi": "Baltic",
+   "tuotteita": 17,
+   "paivitetty": "2026-11-12"
+  },
+  {
+   "handle": "barocook",
+   "nimi": "Barocook",
+   "tuotteita": 2,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "bema",
+   "nimi": "BEMA",
+   "tuotteita": 9,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "berkley",
+   "nimi": "Berkley",
+   "tuotteita": 426,
+   "paivitetty": "2026-12-04"
+  },
+  {
+   "handle": "bete",
+   "nimi": "Bete",
+   "tuotteita": 10,
+   "paivitetty": "2026-12-04"
+  },
+  {
+   "handle": "bft",
+   "nimi": "BFT",
+   "tuotteita": 57,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "bkk",
+   "nimi": "BKK",
+   "tuotteita": 30,
+   "paivitetty": "2026-12-04"
+  },
+  {
+   "handle": "blackfriday",
+   "nimi": "Black Friday",
+   "tuotteita": 0,
+   "paivitetty": "2026-10-20"
+  },
+  {
+   "handle": "black-friday-kalastustarvikkeet",
+   "nimi": "Black Friday - Kalastustarvikkeet",
+   "tuotteita": 0,
+   "paivitetty": "2026-10-20"
+  },
+  {
+   "handle": "black-friday-kelat-vavat-ja-setit",
+   "nimi": "Black Friday - Kelat, vavat ja setit",
+   "tuotteita": 0,
+   "paivitetty": "2026-10-20"
+  },
+  {
+   "handle": "black-friday-tekstiilit",
+   "nimi": "Black Friday - Tekstiilit",
+   "tuotteita": 0,
+   "paivitetty": "2026-10-20"
+  },
+  {
+   "handle": "black-friday-vene-elektroniikka",
+   "nimi": "Black Friday - Vene-elektroniikka",
+   "tuotteita": 0,
+   "paivitetty": "2026-10-20"
+  },
+  {
+   "handle": "black-friday-vieheet",
+   "nimi": "Black Friday - Vieheet",
+   "tuotteita": 0,
+   "paivitetty": "2026-10-20"
+  },
+  {
+   "handle": "blackfin",
+   "nimi": "Blackfin",
+   "tuotteita": 5,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "blade-bait-vieheet",
+   "nimi": "Bladebait ja chatterbait -vieheet",
+   "tuotteita": 56,
+   "paivitetty": "2026-12-04"
+  },
+  {
+   "handle": "blue-fox",
+   "nimi": "Blue Fox",
+   "tuotteita": 15,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "blue-sea-systems",
+   "nimi": "Blue Sea Systems",
+   "tuotteita": 59,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "boat-tech",
+   "nimi": "Boat Tech",
+   "tuotteita": 18,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "bomber",
+   "nimi": "Bomber",
+   "tuotteita": 5,
+   "paivitetty": "2026-12-02"
+  },
+  {
+   "handle": "bronco",
+   "nimi": "Bronco",
+   "tuotteita": 16,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "brandiviikot",
+   "nimi": "Brändiviikot",
+   "tuotteita": 0,
+   "paivitetty": "2026-08-11"
+  },
+  {
+   "handle": "bushnell",
+   "nimi": "Bushnell",
+   "tuotteita": 3,
+   "paivitetty": "2026-11-12"
+  },
+  {
+   "handle": "c-map",
+   "nimi": "C-MAP",
+   "tuotteita": 9,
+   "paivitetty": "2026-12-03"
+  },
+  {
+   "handle": "cagi",
+   "nimi": "Cagi",
+   "tuotteita": 1,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "calico-cat",
+   "nimi": "Calico Cat",
+   "tuotteita": 6,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "captn-greenfin",
+   "nimi": "Capt'n Greenfin",
+   "tuotteita": 4,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "catherine",
+   "nimi": "Catherine",
+   "tuotteita": 1,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "chefs-choice",
+   "nimi": "Chef's Choice",
+   "tuotteita": 5,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "clarion",
+   "nimi": "Clarion",
+   "tuotteita": 21,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "climax",
+   "nimi": "Climax",
+   "tuotteita": 7,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "cobra",
+   "nimi": "Cobra",
+   "tuotteita": 6,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "comstedt",
+   "nimi": "Comstedt",
+   "tuotteita": 2,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "crewsaver",
+   "nimi": "Crewsaver",
+   "tuotteita": 14,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "cwc",
+   "nimi": "CWC",
+   "tuotteita": 45,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "daiwa",
+   "nimi": "Daiwa",
+   "tuotteita": 540,
+   "paivitetty": "2026-12-04"
+  },
+  {
+   "handle": "dam",
+   "nimi": "DAM",
+   "tuotteita": 226,
+   "paivitetty": "2026-12-04"
+  },
+  {
+   "handle": "deeper",
+   "nimi": "Deeper",
+   "tuotteita": 13,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "delfin",
+   "nimi": "Delfin",
+   "tuotteita": 15,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "dexter",
+   "nimi": "Dexter",
+   "tuotteita": 1,
+   "paivitetty": "2026-11-12"
+  },
+  {
+   "handle": "dida",
+   "nimi": "Dida",
+   "tuotteita": 37,
+   "paivitetty": "2026-12-02"
+  },
+  {
+   "handle": "durasafe",
+   "nimi": "DuraSafe",
+   "tuotteita": 1,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "e-v-trutta",
+   "nimi": "E.V.Trutta",
+   "tuotteita": 4,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "easterner",
+   "nimi": "Easterner",
+   "tuotteita": 6,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "easy-cooking",
+   "nimi": "Easy Cooking",
+   "tuotteita": 4,
+   "paivitetty": "2026-12-03"
+  },
+  {
+   "handle": "eco-master",
+   "nimi": "Eco Master",
+   "tuotteita": 2,
+   "paivitetty": "2026-12-04"
+  },
+  {
+   "handle": "ecooler",
+   "nimi": "Ecooler",
+   "tuotteita": 5,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "emax",
+   "nimi": "Emax",
+   "tuotteita": 4,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "era-outdoor",
+   "nimi": "Erä Outdoor",
+   "tuotteita": 2,
+   "paivitetty": "2026-11-12"
+  },
+  {
+   "handle": "eude-marine",
+   "nimi": "Eude Marine",
+   "tuotteita": 1,
+   "paivitetty": "2026-11-05"
+  },
+  {
+   "handle": "eumer",
+   "nimi": "Eumer",
+   "tuotteita": 14,
+   "paivitetty": "2026-12-02"
+  },
+  {
+   "handle": "feeder-concept",
+   "nimi": "Feeder Concept",
+   "tuotteita": 41,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "fisherman",
+   "nimi": "Fisherman",
+   "tuotteita": 44,
+   "paivitetty": "2026-12-02"
+  },
+  {
+   "handle": "fishinno",
+   "nimi": "Fishinno",
+   "tuotteita": 2,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "fladen",
+   "nimi": "Fladen",
+   "tuotteita": 402,
+   "paivitetty": "2026-12-04"
+  },
+  {
+   "handle": "flash-eye",
+   "nimi": "Flash Eye",
+   "tuotteita": 7,
+   "paivitetty": "2026-12-04"
+  },
+  {
+   "handle": "fluorocarbon",
+   "nimi": "Fluorocarbon",
+   "tuotteita": 19,
+   "paivitetty": "2026-12-02"
+  },
+  {
+   "handle": "foodmax",
+   "nimi": "Foodmax",
+   "tuotteita": 18,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "fusion",
+   "nimi": "Fusion",
+   "tuotteita": 6,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "g-t-r",
+   "nimi": "G.T.R",
+   "tuotteita": 28,
+   "paivitetty": "2026-12-04"
+  },
+  {
+   "handle": "garmin",
+   "nimi": "Garmin",
+   "tuotteita": 394,
+   "paivitetty": "2026-12-04"
+  },
+  {
+   "handle": "garmin-marine-deal",
+   "nimi": "Garmin Marine Deal",
+   "tuotteita": 15,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "garmin-super-deals",
+   "nimi": "Garmin Super Deals",
+   "tuotteita": 18,
+   "paivitetty": "2026-12-03"
+  },
+  {
+   "handle": "garmin-syysale-2026",
+   "nimi": "Garmin Syysale 2026",
+   "tuotteita": 42,
+   "paivitetty": "2026-12-03"
+  },
+  {
+   "handle": "garmin-uutuudet-kalastajille",
+   "nimi": "Garmin uutuudet kalastajille",
+   "tuotteita": 25,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "gator",
+   "nimi": "Gator",
+   "tuotteita": 24,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "gerber",
+   "nimi": "Gerber",
+   "tuotteita": 54,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "greys",
+   "nimi": "Greys",
+   "tuotteita": 73,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "grizzly",
+   "nimi": "Grizzly",
+   "tuotteita": 6,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "grundens",
+   "nimi": "Grundens",
+   "tuotteita": 100,
+   "paivitetty": "2026-12-03"
+  },
+  {
+   "handle": "gunki",
+   "nimi": "Gunki",
+   "tuotteita": 71,
+   "paivitetty": "2026-12-04"
+  },
+  {
+   "handle": "haavit-ja-nostokoukut",
+   "nimi": "Haavit ja nostokoukut",
+   "tuotteita": 82,
+   "paivitetty": "2026-12-04"
+  },
+  {
+   "handle": "hansen",
+   "nimi": "Hansen",
+   "tuotteita": 6,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "happy-angler",
+   "nimi": "Happy Angler",
+   "tuotteita": 53,
+   "paivitetty": "2026-12-04"
+  },
+  {
+   "handle": "happy-days",
+   "nimi": "Happy Days",
+   "tuotteita": 0,
+   "paivitetty": "2026-09-24"
+  },
+  {
+   "handle": "happy-days-alle-10-tarjoukset",
+   "nimi": "Happy Days - Alle 10 € tarjoukset",
+   "tuotteita": 0,
+   "paivitetty": "2026-09-24"
+  },
+  {
+   "handle": "happy-days-garmin-tarjoukset",
+   "nimi": "Happy Days - Garmin tarjoukset",
+   "tuotteita": 0,
+   "paivitetty": "2026-09-24"
+  },
+  {
+   "handle": "happy-days-kelat-vavat-ja-setit",
+   "nimi": "Happy Days - Kelat, vavat ja setit",
+   "tuotteita": 0,
+   "paivitetty": "2026-09-24"
+  },
+  {
+   "handle": "happy-days-paivan-diilit",
+   "nimi": "Happy Days - Päivän Diilit",
+   "tuotteita": 0,
+   "paivitetty": "2026-09-24"
+  },
+  {
+   "handle": "happy-days-tekstiilit",
+   "nimi": "Happy Days - Tekstiilit",
+   "tuotteita": 0,
+   "paivitetty": "2026-09-24"
+  },
+  {
+   "handle": "happy-days-vene-elektroniikka",
+   "nimi": "Happy Days - Vene-elektroniikka",
+   "tuotteita": 0,
+   "paivitetty": "2026-09-24"
+  },
+  {
+   "handle": "happy-days-vieheet",
+   "nimi": "Happy Days - Vieheet",
+   "tuotteita": 0,
+   "paivitetty": "2026-09-24"
+  },
+  {
+   "handle": "happy-days-yli-⭐⭐⭐⭐-arvostelut",
+   "nimi": "Happy Days - Yli ⭐⭐⭐⭐ arvostelut",
+   "tuotteita": 0,
+   "paivitetty": "2026-09-24"
+  },
+  {
+   "handle": "hardy",
+   "nimi": "Hardy",
+   "tuotteita": 53,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "haukijigit-ja-shadit",
+   "nimi": "Haukijigit ja -shadit",
+   "tuotteita": 168,
+   "paivitetty": "2026-12-04"
+  },
+  {
+   "handle": "suosituimmat-haukivieheet",
+   "nimi": "Haukivieheet",
+   "tuotteita": 297,
+   "paivitetty": "2026-12-04"
+  },
+  {
+   "handle": "heinola-jaaporat",
+   "nimi": "Heinola Jääporat",
+   "tuotteita": 0,
+   "paivitetty": "2026-05-26"
+  },
+  {
+   "handle": "heittoperhot-ja-leechit",
+   "nimi": "Heittoperhot ja leechit",
+   "tuotteita": 20,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "hella-marine",
+   "nimi": "Hella Marine",
+   "tuotteita": 25,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "hk-varma",
+   "nimi": "HK Varma",
+   "tuotteita": 17,
+   "paivitetty": "2026-12-02"
+  },
+  {
+   "handle": "hl-fish",
+   "nimi": "HL-Fish",
+   "tuotteita": 2,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "houkutuslevyt",
+   "nimi": "Houkutuslevyt",
+   "tuotteita": 0,
+   "paivitetty": "2026-08-19"
+  },
+  {
+   "handle": "humminbird",
+   "nimi": "Humminbird",
+   "tuotteita": 80,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "hurricane",
+   "nimi": "Hurricane",
+   "tuotteita": 43,
+   "paivitetty": "2026-12-03"
+  },
+  {
+   "handle": "hydra",
+   "nimi": "Hydra",
+   "tuotteita": 12,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "hydrauliohjaus-ja-ohjauspyorat",
+   "nimi": "Hydrauliohjaus ja ohjauspyörät",
+   "tuotteita": 14,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "hydroslide",
+   "nimi": "Hydroslide",
+   "tuotteita": 1,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "hyrrakelasetit",
+   "nimi": "Hyrräkelasetit",
+   "tuotteita": 24,
+   "paivitetty": "2026-12-03"
+  },
+  {
+   "handle": "hyrrakelat",
+   "nimi": "Hyrräkelat",
+   "tuotteita": 174,
+   "paivitetty": "2026-12-04"
+  },
+  {
+   "handle": "hyrrakelavavat",
+   "nimi": "Hyrräkelavavat",
+   "tuotteita": 145,
+   "paivitetty": "2026-12-04"
+  },
+  {
+   "handle": "ideal",
+   "nimi": "Ideal",
+   "tuotteita": 4,
+   "paivitetty": "2026-11-12"
+  },
+  {
+   "handle": "igloo",
+   "nimi": "Igloo",
+   "tuotteita": 31,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "illex",
+   "nimi": "Illex",
+   "tuotteita": 9,
+   "paivitetty": "2026-12-02"
+  },
+  {
+   "handle": "inuit",
+   "nimi": "Inuit",
+   "tuotteita": 1,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "isfog",
+   "nimi": "Isfog",
+   "tuotteita": 7,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "islure",
+   "nimi": "Islure",
+   "tuotteita": 5,
+   "paivitetty": "2026-12-03"
+  },
+  {
+   "handle": "ismo",
+   "nimi": "Ismo",
+   "tuotteita": 1,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "isotherm",
+   "nimi": "Isotherm",
+   "tuotteita": 1,
+   "paivitetty": "2026-11-12"
+  },
+  {
+   "handle": "jakki",
+   "nimi": "Jakki",
+   "tuotteita": 37,
+   "paivitetty": "2026-12-02"
+  },
+  {
+   "handle": "james",
+   "nimi": "James",
+   "tuotteita": 3,
+   "paivitetty": "2026-12-04"
+  },
+  {
+   "handle": "jasu",
+   "nimi": "Jasu",
+   "tuotteita": 166,
+   "paivitetty": "2026-12-04"
+  },
+  {
+   "handle": "jenna-vaaput",
+   "nimi": "Jenna Vaaput",
+   "tuotteita": 3,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "jerkit",
+   "nimi": "Jerkit",
+   "tuotteita": 72,
+   "paivitetty": "2026-12-04"
+  },
+  {
+   "handle": "jesse",
+   "nimi": "Jesse",
+   "tuotteita": 25,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "jigipaat-ja-jigiruuvit",
+   "nimi": "Jigipäät ja jigiruuvit",
+   "tuotteita": 123,
+   "paivitetty": "2026-12-04"
+  },
+  {
+   "handle": "jigit-ja-mikrojigit",
+   "nimi": "Jigit ja mikrojigit",
+   "tuotteita": 345,
+   "paivitetty": "2026-12-04"
+  },
+  {
+   "handle": "jk-uistin",
+   "nimi": "JK-Uistin",
+   "tuotteita": 1,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "jonttu",
+   "nimi": "Jonttu",
+   "tuotteita": 15,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "joulu",
+   "nimi": "Joulu - Kalastajan joululahjat",
+   "tuotteita": 78,
+   "paivitetty": "2026-12-04"
+  },
+  {
+   "handle": "jrc",
+   "nimi": "JRC",
+   "tuotteita": 80,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "jaakairat-ja-akkukairat",
+   "nimi": "Jääkairat ja akkukairat",
+   "tuotteita": 35,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "jaamerikalastus",
+   "nimi": "Jäämerikalastus",
+   "tuotteita": 97,
+   "paivitetty": "2026-12-04"
+  },
+  {
+   "handle": "k-p-baits",
+   "nimi": "K.P Baits",
+   "tuotteita": 100,
+   "paivitetty": "2026-12-04"
+  },
+  {
+   "handle": "kaapelit-johdot-ja-adapterit",
+   "nimi": "Kaapelit, johdot ja adapterit",
+   "tuotteita": 58,
+   "paivitetty": "2026-12-02"
+  },
+  {
+   "handle": "kahluuhousut-ja-saappaat",
+   "nimi": "Kahluuhousut ja -saappaat",
+   "tuotteita": 54,
+   "paivitetty": "2026-12-04"
+  },
+  {
+   "handle": "kahluukengat",
+   "nimi": "Kahluukengät",
+   "tuotteita": 24,
+   "paivitetty": "2026-12-02"
+  },
+  {
+   "handle": "kahluuvarusteet",
+   "nimi": "Kahluuvarusteet",
+   "tuotteita": 78,
+   "paivitetty": "2026-12-04"
+  },
+  {
+   "handle": "kaikki-kelat-vavat-ja-setit",
+   "nimi": "Kaikki kelat, vavat ja setit",
+   "tuotteita": 302,
+   "paivitetty": "2026-12-04"
+  },
+  {
+   "handle": "kaikuanturit-ja-pilkkianturit",
+   "nimi": "Kaikuanturit ja pilkkianturit",
+   "tuotteita": 64,
+   "paivitetty": "2026-12-03"
+  },
+  {
+   "handle": "kaikuluotaimet",
+   "nimi": "Kaikuluotaimet",
+   "tuotteita": 9,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "kaisla",
+   "nimi": "Kaisla",
+   "tuotteita": 5,
+   "paivitetty": "2026-11-12"
+  },
+  {
+   "handle": "kalasakset-ja-kalapiikit",
+   "nimi": "Kalasakset ja kalapiikit",
+   "tuotteita": 4,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "kalastus",
+   "nimi": "Kalastus",
+   "tuotteita": 5084,
+   "paivitetty": "2026-12-04"
+  },
+  {
+   "handle": "kalastuspihdit-ja-tyokalut",
+   "nimi": "Kalastuspihdit ja työkalut",
+   "tuotteita": 68,
+   "paivitetty": "2026-12-04"
+  },
+  {
+   "handle": "kalastustarvikkeet",
+   "nimi": "Kalastustarvikkeet",
+   "tuotteita": 1489,
+   "paivitetty": "2026-12-04"
+  },
+  {
+   "handle": "kalastusvaatteet",
+   "nimi": "Kalastusvaatteet",
+   "tuotteita": 513,
+   "paivitetty": "2026-12-04"
+  },
+  {
+   "handle": "kalaverkot",
+   "nimi": "Kalaverkot",
+   "tuotteita": 4,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "kannettavat-kaikuluotaimet",
+   "nimi": "Kannettavat kaikuluotaimet",
+   "tuotteita": 26,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "karikko",
+   "nimi": "Karikko",
+   "tuotteita": 20,
+   "paivitetty": "2026-12-04"
+  },
+  {
+   "handle": "karismax",
+   "nimi": "Karismax",
+   "tuotteita": 15,
+   "paivitetty": "2026-12-03"
+  },
+  {
+   "handle": "karttakortit",
+   "nimi": "Karttakortit",
+   "tuotteita": 124,
+   "paivitetty": "2026-12-04"
+  },
+  {
+   "handle": "karttaplotterit",
+   "nimi": "Karttaplotterit",
+   "tuotteita": 7,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "katiskat-sumput-ja-rysat",
+   "nimi": "Katiskat ja sumput",
+   "tuotteita": 2,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "kaweri",
+   "nimi": "Kaweri",
+   "tuotteita": 7,
+   "paivitetty": "2026-12-03"
+  },
+  {
+   "handle": "keelshield",
+   "nimi": "Keelshield",
+   "tuotteita": 1,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "kelat",
+   "nimi": "Kelat",
+   "tuotteita": 450,
+   "paivitetty": "2026-12-04"
+  },
+  {
+   "handle": "kelluntapukineet",
+   "nimi": "Kelluntapukineet",
+   "tuotteita": 10,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "kelluntarenkaat-ja-kajakit",
+   "nimi": "Kelluntarenkaat ja kajakit",
+   "tuotteita": 15,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "kengat-ja-saappaat",
+   "nimi": "Kengät ja saappaat",
+   "tuotteita": 12,
+   "paivitetty": "2026-12-03"
+  },
+  {
+   "handle": "kesaale",
+   "nimi": "Kesäale",
+   "tuotteita": 0,
+   "paivitetty": "2026-08-27"
+  },
+  {
+   "handle": "kesaale-elektroniikka",
+   "nimi": "Kesäale | Elektroniikka",
+   "tuotteita": 0,
+   "paivitetty": "2026-08-27"
+  },
+  {
+   "handle": "kesaale-kelat-vavat-setit",
+   "nimi": "Kesäale | Kelat, vavat, setit",
+   "tuotteita": 0,
+   "paivitetty": "2026-08-27"
+  },
+  {
+   "handle": "kesaale-tarvikkeet",
+   "nimi": "Kesäale | Tarvikkeet",
+   "tuotteita": 0,
+   "paivitetty": "2026-08-27"
+  },
+  {
+   "handle": "kesaale-tekstiilit",
+   "nimi": "Kesäale | Tekstiilit",
+   "tuotteita": 0,
+   "paivitetty": "2026-08-27"
+  },
+  {
+   "handle": "kesaale-veneily",
+   "nimi": "Kesäale | Veneily",
+   "tuotteita": 0,
+   "paivitetty": "2026-08-27"
+  },
+  {
+   "handle": "kesaale-vieheet",
+   "nimi": "Kesäale | Vieheet",
+   "tuotteita": 0,
+   "paivitetty": "2026-08-27"
+  },
+  {
+   "handle": "keulamoottorit-ja-tarvikkeet",
+   "nimi": "Keulamoottorit ja tarvikkeet",
+   "tuotteita": 110,
+   "paivitetty": "2026-12-04"
+  },
+  {
+   "handle": "kinetic",
+   "nimi": "Kinetic",
+   "tuotteita": 164,
+   "paivitetty": "2026-12-04"
+  },
+  {
+   "handle": "klubitarjoukset",
+   "nimi": "Klubitarjoukset",
+   "tuotteita": 0,
+   "paivitetty": "2026-11-15"
+  },
+  {
+   "handle": "koukut",
+   "nimi": "Koukut ja rigit",
+   "tuotteita": 84,
+   "paivitetty": "2026-12-04"
+  },
+  {
+   "handle": "suosituimmat-kuhavieheet",
+   "nimi": "Kuhavieheet",
+   "tuotteita": 279,
+   "paivitetty": "2026-12-04"
+  },
+  {
+   "handle": "kuitusiimat",
+   "nimi": "Kuitusiimat",
+   "tuotteita": 143,
+   "paivitetty": "2026-12-04"
+  },
+  {
+   "handle": "kuore",
+   "nimi": "Kuore",
+   "tuotteita": 20,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "kuusamon-uistin",
+   "nimi": "Kuusamon Uistin",
+   "tuotteita": 85,
+   "paivitetty": "2026-12-04"
+  },
+  {
+   "handle": "kylmalaukut-ja-tarvikkeet",
+   "nimi": "Kylmälaukut ja tarvikkeet",
+   "tuotteita": 52,
+   "paivitetty": "2026-12-02"
+  },
+  {
+   "handle": "kasineet",
+   "nimi": "Käsineet",
+   "tuotteita": 43,
+   "paivitetty": "2026-12-04"
+  },
+  {
+   "handle": "lahjatavarat-ja-kirjat",
+   "nimi": "Lahjatavarat ja kirjat",
+   "tuotteita": 70,
+   "paivitetty": "2026-12-04"
+  },
+  {
+   "handle": "lalizas",
+   "nimi": "Lalizas",
+   "tuotteita": 1,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "lasten-kalastusvalineet",
+   "nimi": "Lasten kalastusvälineet",
+   "tuotteita": 30,
+   "paivitetty": "2026-12-02"
+  },
+  {
+   "handle": "laxstrom",
+   "nimi": "Laxström",
+   "tuotteita": 3,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "leech",
+   "nimi": "Leech",
+   "tuotteita": 42,
+   "paivitetty": "2026-12-04"
+  },
+  {
+   "handle": "lenco",
+   "nimi": "Lenco",
+   "tuotteita": 6,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "lepuuttajat",
+   "nimi": "Lepuuttajat",
+   "tuotteita": 24,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "lifesaver",
+   "nimi": "LifeSaver",
+   "tuotteita": 1,
+   "paivitetty": "2026-06-04"
+  },
+  {
+   "handle": "lindy",
+   "nimi": "Lindy",
+   "tuotteita": 1,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "lineaeffe",
+   "nimi": "Lineaeffe",
+   "tuotteita": 8,
+   "paivitetty": "2026-12-02"
+  },
+  {
+   "handle": "lipat",
+   "nimi": "Lipat",
+   "tuotteita": 120,
+   "paivitetty": "2026-12-04"
+  },
+  {
+   "handle": "livekaikuluotaimet-ja-anturit",
+   "nimi": "Livekaikuluotaimet ja anturit",
+   "tuotteita": 25,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "lmp",
+   "nimi": "LMP",
+   "tuotteita": 3,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "lowrance",
+   "nimi": "Lowrance",
+   "tuotteita": 206,
+   "paivitetty": "2026-12-04"
+  },
+  {
+   "handle": "lowrance-eagle-c-map-karttakortti-kesakampanja-2026",
+   "nimi": "Lowrance Eagle + C-MAP karttakortti Kesäkampanja 2026",
+   "tuotteita": 6,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "lowrance-elite-fs-c-map-karttakortti-kesakampanja-2026",
+   "nimi": "Lowrance Elite FS + C-MAP karttakortti Kesäkampanja 2026",
+   "tuotteita": 6,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "lowrance-kevatkampanja-2026",
+   "nimi": "Lowrance Kevätkampanja 2026",
+   "tuotteita": 26,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "lowrance-syyskampanja",
+   "nimi": "Lowrance Syyskampanja",
+   "tuotteita": 26,
+   "paivitetty": "2026-12-02"
+  },
+  {
+   "handle": "ltc",
+   "nimi": "LTC",
+   "tuotteita": 20,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "lucky-john",
+   "nimi": "Lucky John",
+   "tuotteita": 121,
+   "paivitetty": "2026-12-03"
+  },
+  {
+   "handle": "lusikkauistimet",
+   "nimi": "Lusikkauistimet",
+   "tuotteita": 106,
+   "paivitetty": "2026-12-04"
+  },
+  {
+   "handle": "lampokerrastot",
+   "nimi": "Lämpökerrastot",
+   "tuotteita": 31,
+   "paivitetty": "2026-12-02"
+  },
+  {
+   "handle": "lampopohjalliset",
+   "nimi": "Lämpöpohjalliset",
+   "tuotteita": 3,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "lampopuvut-ja-haalarit",
+   "nimi": "Lämpöpuvut ja haalarit",
+   "tuotteita": 45,
+   "paivitetty": "2026-12-04"
+  },
+  {
+   "handle": "lamposaappaat",
+   "nimi": "Lämpösaappaat",
+   "tuotteita": 15,
+   "paivitetty": "2026-12-02"
+  },
+  {
+   "handle": "madcat",
+   "nimi": "MadCat",
+   "tuotteita": 1,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "mag-pro",
+   "nimi": "Mag-Pro",
+   "tuotteita": 2,
+   "paivitetty": "2026-06-04"
+  },
+  {
+   "handle": "maka-vaappu",
+   "nimi": "MaKa-vaappu",
+   "tuotteita": 4,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "marco",
+   "nimi": "Marco",
+   "tuotteita": 4,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "marinepool",
+   "nimi": "Marinepool",
+   "tuotteita": 11,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "marinvent",
+   "nimi": "Marinvent",
+   "tuotteita": 17,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "maritim",
+   "nimi": "Maritim",
+   "tuotteita": 17,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "marttiini",
+   "nimi": "Marttiini",
+   "tuotteita": 68,
+   "paivitetty": "2026-12-04"
+  },
+  {
+   "handle": "mas-production",
+   "nimi": "MAS-Production",
+   "tuotteita": 11,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "master",
+   "nimi": "Master",
+   "tuotteita": 25,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "mastrad",
+   "nimi": "Mastrad",
+   "tuotteita": 1,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "mate",
+   "nimi": "Mate",
+   "tuotteita": 1,
+   "paivitetty": "2026-11-16"
+  },
+  {
+   "handle": "meiho",
+   "nimi": "MEIHO",
+   "tuotteita": 12,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "mente-marine",
+   "nimi": "Mente Marine",
+   "tuotteita": 3,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "merikalastusvavat",
+   "nimi": "Merikalastusvavat",
+   "tuotteita": 129,
+   "paivitetty": "2026-12-02"
+  },
+  {
+   "handle": "meritaimen-vieheet",
+   "nimi": "Meritaimen vieheet",
+   "tuotteita": 73,
+   "paivitetty": "2026-12-04"
+  },
+  {
+   "handle": "messutarjoukset",
+   "nimi": "Messutarjoukset",
+   "tuotteita": 0,
+   "paivitetty": "2026-05-26"
+  },
+  {
+   "handle": "messutarjoukset-kalastustarvikkeet",
+   "nimi": "Messutarjoukset - Kalastustarvikkeet",
+   "tuotteita": 0,
+   "paivitetty": "2026-05-26"
+  },
+  {
+   "handle": "messutarjoukset-kelat-ja-vavat",
+   "nimi": "Messutarjoukset - Kelat ja vavat",
+   "tuotteita": 0,
+   "paivitetty": "2026-05-26"
+  },
+  {
+   "handle": "messutarjoukset-pukeutuminen",
+   "nimi": "Messutarjoukset - Pukeutuminen",
+   "tuotteita": 0,
+   "paivitetty": "2026-05-26"
+  },
+  {
+   "handle": "messutarjoukset-vene-elektroniikka",
+   "nimi": "Messutarjoukset - Vene-elektroniikka",
+   "tuotteita": 0,
+   "paivitetty": "2026-05-26"
+  },
+  {
+   "handle": "messutarjoukset-veneily",
+   "nimi": "Messutarjoukset - Veneily",
+   "tuotteita": 0,
+   "paivitetty": "2026-05-26"
+  },
+  {
+   "handle": "mikado",
+   "nimi": "Mikado",
+   "tuotteita": 425,
+   "paivitetty": "2026-12-04"
+  },
+  {
+   "handle": "minn-kota",
+   "nimi": "Minn Kota",
+   "tuotteita": 101,
+   "paivitetty": "2026-12-04"
+  },
+  {
+   "handle": "mitchell",
+   "nimi": "Mitchell",
+   "tuotteita": 67,
+   "paivitetty": "2026-12-04"
+  },
+  {
+   "handle": "mondial-f",
+   "nimi": "Mondial-F",
+   "tuotteita": 0,
+   "paivitetty": "2026-05-26"
+  },
+  {
+   "handle": "monofiilisiimat",
+   "nimi": "Monofiilisiimat",
+   "tuotteita": 28,
+   "paivitetty": "2026-12-03"
+  },
+  {
+   "handle": "mora",
+   "nimi": "Mora",
+   "tuotteita": 12,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "mormuskat",
+   "nimi": "Mormuskat",
+   "tuotteita": 16,
+   "paivitetty": "2026-12-04"
+  },
+  {
+   "handle": "motorguide",
+   "nimi": "MotorGuide",
+   "tuotteita": 32,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "mullion",
+   "nimi": "Mullion",
+   "tuotteita": 2,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "multiflex",
+   "nimi": "Multiflex",
+   "tuotteita": 0,
+   "paivitetty": "2026-05-26"
+  },
+  {
+   "handle": "mustad",
+   "nimi": "Mustad",
+   "tuotteita": 41,
+   "paivitetty": "2026-12-04"
+  },
+  {
+   "handle": "muu-vene-elektroniikka",
+   "nimi": "Muu vene-elektroniikka, akut ja laturit",
+   "tuotteita": 148,
+   "paivitetty": "2026-12-04"
+  },
+  {
+   "handle": "muut-retkeilytarvikkeet",
+   "nimi": "Muut retkeilytarvikkeet",
+   "tuotteita": 66,
+   "paivitetty": "2026-12-03"
+  },
+  {
+   "handle": "muut-uistelutarvikkeet",
+   "nimi": "Muut uistelutarvikkeet",
+   "tuotteita": 6,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "muut-veneilytarvikkeet",
+   "nimi": "Muut veneilytarvikkeet",
+   "tuotteita": 132,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "myran",
+   "nimi": "Myran",
+   "tuotteita": 30,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "masterspo",
+   "nimi": "Mästerspö",
+   "tuotteita": 2,
+   "paivitetty": "2026-11-12"
+  },
+  {
+   "handle": "navionics",
+   "nimi": "Navionics",
+   "tuotteita": 40,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "navisafe",
+   "nimi": "Navisafe",
+   "tuotteita": 5,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "nebo",
+   "nimi": "NEBO",
+   "tuotteita": 49,
+   "paivitetty": "2026-12-04"
+  },
+  {
+   "handle": "nils-master",
+   "nimi": "Nils Master",
+   "tuotteita": 27,
+   "paivitetty": "2026-12-04"
+  },
+  {
+   "handle": "nordic",
+   "nimi": "Nordic",
+   "tuotteita": 4,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "nordic-marine",
+   "nimi": "Nordic Marine",
+   "tuotteita": 1,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "norfin",
+   "nimi": "Norfin",
+   "tuotteita": 117,
+   "paivitetty": "2026-12-04"
+  },
+  {
+   "handle": "norolan",
+   "nimi": "Norolan",
+   "tuotteita": 8,
+   "paivitetty": "2026-11-12"
+  },
+  {
+   "handle": "north-outdoor",
+   "nimi": "North Outdoor",
+   "tuotteita": 85,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "northern-king",
+   "nimi": "Northern King",
+   "tuotteita": 1,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "nortrek",
+   "nimi": "Nortrek",
+   "tuotteita": 48,
+   "paivitetty": "2026-12-02"
+  },
+  {
+   "handle": "naytonsuojat-ja-asennustarvikkeet",
+   "nimi": "Näytönsuojat ja asennustarvikkeet",
+   "tuotteita": 120,
+   "paivitetty": "2026-12-03"
+  },
+  {
+   "handle": "oceansouth",
+   "nimi": "Oceansouth",
+   "tuotteita": 19,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "odeo",
+   "nimi": "Odeo",
+   "tuotteita": 1,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "okuma",
+   "nimi": "Okuma",
+   "tuotteita": 135,
+   "paivitetty": "2026-12-03"
+  },
+  {
+   "handle": "ongintatarvikkeet-ja-silakkalitkat",
+   "nimi": "Ongintatarvikkeet ja silakkalitkat",
+   "tuotteita": 137,
+   "paivitetty": "2026-12-04"
+  },
+  {
+   "handle": "onkivavat-ja-kelaonkivavat",
+   "nimi": "Onkivavat ja kelaonkivavat",
+   "tuotteita": 21,
+   "paivitetty": "2026-12-02"
+  },
+  {
+   "handle": "opm",
+   "nimi": "OPM",
+   "tuotteita": 19,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "orka",
+   "nimi": "Orka",
+   "tuotteita": 24,
+   "paivitetty": "2026-12-03"
+  },
+  {
+   "handle": "osculati",
+   "nimi": "Osculati",
+   "tuotteita": 26,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "osku",
+   "nimi": "Osku",
+   "tuotteita": 5,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "ote",
+   "nimi": "OTE",
+   "tuotteita": 4,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "outlet",
+   "nimi": "OUTLET",
+   "tuotteita": 1136,
+   "paivitetty": "2026-12-04"
+  },
+  {
+   "handle": "outlet-viimeiset-kappaleet",
+   "nimi": "OUTLET - Viimeiset kappaleet!",
+   "tuotteita": 39,
+   "paivitetty": "2026-12-05"
+  },
+  {
+   "handle": "owner",
+   "nimi": "OWNER",
+   "tuotteita": 12,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "paidat-ja-hupparit",
+   "nimi": "Paidat ja hupparit",
+   "tuotteita": 93,
+   "paivitetty": "2026-12-04"
+  },
+  {
+   "handle": "painouistimet",
+   "nimi": "Painouistimet",
+   "tuotteita": 3,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "pakettitarjoukset",
+   "nimi": "Pakettitarjoukset - Osta ja säästä!",
+   "tuotteita": 0,
+   "paivitetty": "2026-05-26"
+  },
+  {
+   "handle": "patriot",
+   "nimi": "Patriot",
+   "tuotteita": 491,
+   "paivitetty": "2026-12-04"
+  },
+  {
+   "handle": "paukkuliivit-ja-pelastusliivit",
+   "nimi": "Paukkuliivit ja pelastusliivit",
+   "tuotteita": 15,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "pelastuspuvut",
+   "nimi": "Pelastuspuvut",
+   "tuotteita": 2,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "penn",
+   "nimi": "Penn",
+   "tuotteita": 217,
+   "paivitetty": "2026-12-03"
+  },
+  {
+   "handle": "perhokalastus",
+   "nimi": "Perhokalastus",
+   "tuotteita": 199,
+   "paivitetty": "2026-12-04"
+  },
+  {
+   "handle": "perhokalastussetit",
+   "nimi": "Perhokalastussetit",
+   "tuotteita": 21,
+   "paivitetty": "2026-12-03"
+  },
+  {
+   "handle": "perhokelat",
+   "nimi": "Perhokelat",
+   "tuotteita": 47,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "perhorasiat-ja-tarvikkeet",
+   "nimi": "Perhorasiat ja -tarvikkeet",
+   "tuotteita": 39,
+   "paivitetty": "2026-12-02"
+  },
+  {
+   "handle": "perhosiimat-ja-perukkeet",
+   "nimi": "Perhosiimat ja perukkeet",
+   "tuotteita": 14,
+   "paivitetty": "2026-12-03"
+  },
+  {
+   "handle": "perhot-ja-perholajitelmat",
+   "nimi": "Perhot ja perholajitelmat",
+   "tuotteita": 18,
+   "paivitetty": "2026-12-03"
+  },
+  {
+   "handle": "perhovavat",
+   "nimi": "Perhovavat",
+   "tuotteita": 60,
+   "paivitetty": "2026-12-03"
+  },
+  {
+   "handle": "perukkeet-lukot-ja-leikarit",
+   "nimi": "Perukkeet, lukot ja leikarit",
+   "tuotteita": 87,
+   "paivitetty": "2026-12-04"
+  },
+  {
+   "handle": "perza",
+   "nimi": "Perza",
+   "tuotteita": 8,
+   "paivitetty": "2026-12-02"
+  },
+  {
+   "handle": "peramoottorilukot-ja-venelukot",
+   "nimi": "Perämoottorilukot ja venelukot",
+   "tuotteita": 14,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "pientarvikkeet",
+   "nimi": "Pientarvikkeet",
+   "tuotteita": 129,
+   "paivitetty": "2026-12-04"
+  },
+  {
+   "handle": "pilkkiketjut-ja-varikoukut",
+   "nimi": "Pilkkiketjut ja värikoukut",
+   "tuotteita": 11,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "pilkkiminen-ja-talvikalastus",
+   "nimi": "Pilkkiminen ja talvikalastus",
+   "tuotteita": 303,
+   "paivitetty": "2026-12-04"
+  },
+  {
+   "handle": "pilkkisiimat-ja-viehelukot",
+   "nimi": "Pilkkisiimat ja viehelukot",
+   "tuotteita": 5,
+   "paivitetty": "2026-12-03"
+  },
+  {
+   "handle": "pilkkitarvikkeet",
+   "nimi": "Pilkkitarvikkeet",
+   "tuotteita": 21,
+   "paivitetty": "2026-12-04"
+  },
+  {
+   "handle": "pilkkivavat-ja-pilkkikelat",
+   "nimi": "Pilkkivavat ja pilkkikelat",
+   "tuotteita": 95,
+   "paivitetty": "2026-12-04"
+  },
+  {
+   "handle": "venepumput-ja-pilssipumput",
+   "nimi": "Pilssipumput ja venepumput",
+   "tuotteita": 13,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "pisto",
+   "nimi": "Pisto",
+   "tuotteita": 5,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "plaanarit-ja-tarvikkeet",
+   "nimi": "Plaanarit ja tarvikkeet",
+   "tuotteita": 25,
+   "paivitetty": "2026-12-03"
+  },
+  {
+   "handle": "plano",
+   "nimi": "Plano",
+   "tuotteita": 85,
+   "paivitetty": "2026-12-04"
+  },
+  {
+   "handle": "platil",
+   "nimi": "Platil",
+   "tuotteita": 6,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "polarbite",
+   "nimi": "Polarbite",
+   "tuotteita": 9,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "polttoainesailiot",
+   "nimi": "Polttoainesäiliöt",
+   "tuotteita": 8,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "polyform",
+   "nimi": "Polyform",
+   "tuotteita": 27,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "pomperi",
+   "nimi": "Pomperi",
+   "tuotteita": 3,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "popperit-ja-pintavieheet",
+   "nimi": "Popperit ja pintavieheet",
+   "tuotteita": 34,
+   "paivitetty": "2026-12-03"
+  },
+  {
+   "handle": "powerpro",
+   "nimi": "PowerPro",
+   "tuotteita": 12,
+   "paivitetty": "2026-12-04"
+  },
+  {
+   "handle": "pp-lures",
+   "nimi": "PP-Lures",
+   "tuotteita": 2,
+   "paivitetty": "2026-08-17"
+  },
+  {
+   "handle": "pro-master",
+   "nimi": "Pro Master",
+   "tuotteita": 4,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "prologic",
+   "nimi": "Prologic",
+   "tuotteita": 180,
+   "paivitetty": "2026-12-04"
+  },
+  {
+   "handle": "prologic-ja-jrc",
+   "nimi": "Prologic ja JRC",
+   "tuotteita": 260,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "promo-tuotteet",
+   "nimi": "Promo-tuotteet",
+   "tuotteita": 0,
+   "paivitetty": "2026-05-26"
+  },
+  {
+   "handle": "pulzbait",
+   "nimi": "PulzBait",
+   "tuotteita": 16,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "puukot-veitset-ja-teroittimet",
+   "nimi": "Puukot, veitset ja teroittimet",
+   "tuotteita": 83,
+   "paivitetty": "2026-12-04"
+  },
+  {
+   "handle": "pystypilkit-ja-valopilkit",
+   "nimi": "Pystypilkit ja valopilkit",
+   "tuotteita": 38,
+   "paivitetty": "2026-12-04"
+  },
+  {
+   "handle": "pyydysmerkit",
+   "nimi": "Pyydysmerkit",
+   "tuotteita": 0,
+   "paivitetty": "2026-08-19"
+  },
+  {
+   "handle": "pyydystarvikkeet",
+   "nimi": "Pyydystarvikkeet",
+   "tuotteita": 7,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "paahineet-ja-tuubihuivit",
+   "nimi": "Päähineet ja tuubihuivit",
+   "tuotteita": 134,
+   "paivitetty": "2026-12-04"
+  },
+  {
+   "handle": "qr",
+   "nimi": "QR",
+   "tuotteita": 12,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "qvarken",
+   "nimi": "Qvarken",
+   "tuotteita": 5,
+   "paivitetty": "2026-12-03"
+  },
+  {
+   "handle": "raksit-ja-raksihuput",
+   "nimi": "Raksit ja raksihuput",
+   "tuotteita": 1,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "ram",
+   "nimi": "RAM",
+   "tuotteita": 6,
+   "paivitetty": "2026-11-12"
+  },
+  {
+   "handle": "rapala",
+   "nimi": "Rapala",
+   "tuotteita": 255,
+   "paivitetty": "2026-12-04"
+  },
+  {
+   "handle": "ravustus",
+   "nimi": "Ravustus",
+   "tuotteita": 1,
+   "paivitetty": "2026-08-19"
+  },
+  {
+   "handle": "raymarine",
+   "nimi": "Raymarine",
+   "tuotteita": 95,
+   "paivitetty": "2026-12-04"
+  },
+  {
+   "handle": "readme",
+   "nimi": "Readme",
+   "tuotteita": 11,
+   "paivitetty": "2026-11-12"
+  },
+  {
+   "handle": "rebelcell",
+   "nimi": "Rebelcell",
+   "tuotteita": 74,
+   "paivitetty": "2026-12-03"
+  },
+  {
+   "handle": "relax",
+   "nimi": "Relax",
+   "tuotteita": 18,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "remen",
+   "nimi": "Remen",
+   "tuotteita": 18,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "reppujakkarat-ja-pilkkireput",
+   "nimi": "Reppujakkarat ja pilkkireput",
+   "tuotteita": 17,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "reput-ja-rinkat",
+   "nimi": "Reput ja rinkat",
+   "tuotteita": 6,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "retkeily",
+   "nimi": "Retkeily",
+   "tuotteita": 274,
+   "paivitetty": "2026-12-04"
+  },
+  {
+   "handle": "retki",
+   "nimi": "Retki - Retkeilijän luottokumppani",
+   "tuotteita": 106,
+   "paivitetty": "2026-12-04"
+  },
+  {
+   "handle": "retkikeittimet-ja-ruokailu",
+   "nimi": "Retkikeittimet ja retkiruokailu",
+   "tuotteita": 31,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "rhino",
+   "nimi": "Rhino",
+   "tuotteita": 31,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "riistakamerat",
+   "nimi": "Riistakamerat",
+   "tuotteita": 0,
+   "paivitetty": "2026-05-26"
+  },
+  {
+   "handle": "ritchie",
+   "nimi": "Ritchie",
+   "tuotteita": 23,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "riviera",
+   "nimi": "Riviera",
+   "tuotteita": 2,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "robline",
+   "nimi": "Robline",
+   "tuotteita": 38,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "roca",
+   "nimi": "Roca",
+   "tuotteita": 2,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "roster",
+   "nimi": "Roster",
+   "tuotteita": 19,
+   "paivitetty": "2026-12-04"
+  },
+  {
+   "handle": "rusta",
+   "nimi": "Rusta",
+   "tuotteita": 16,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "ruthless-fishing",
+   "nimi": "Ruthless Fishing",
+   "tuotteita": 85,
+   "paivitetty": "2026-12-04"
+  },
+  {
+   "handle": "saappaat-ja-jalkineet",
+   "nimi": "Saappaat ja jalkineet",
+   "tuotteita": 46,
+   "paivitetty": "2026-12-03"
+  },
+  {
+   "handle": "sadeasut",
+   "nimi": "Sadeasut",
+   "tuotteita": 3,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "safari",
+   "nimi": "Safari",
+   "tuotteita": 8,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "sakke-yrjola",
+   "nimi": "Sakke Yrjölä",
+   "tuotteita": 47,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "saku",
+   "nimi": "Saku",
+   "tuotteita": 4,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "salmo",
+   "nimi": "Salmo",
+   "tuotteita": 26,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "savage-gear",
+   "nimi": "Savage Gear",
+   "tuotteita": 632,
+   "paivitetty": "2026-12-04"
+  },
+  {
+   "handle": "savustus",
+   "nimi": "Savustimet",
+   "tuotteita": 5,
+   "paivitetty": "2026-12-03"
+  },
+  {
+   "handle": "scanstrut",
+   "nimi": "Scanstrut",
+   "tuotteita": 62,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "scierra",
+   "nimi": "Scierra",
+   "tuotteita": 14,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "scotty",
+   "nimi": "Scotty",
+   "tuotteita": 37,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "sea-x",
+   "nimi": "Sea-X",
+   "tuotteita": 8,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "sensas",
+   "nimi": "Sensas",
+   "tuotteita": 7,
+   "paivitetty": "2026-12-03"
+  },
+  {
+   "handle": "shakespeare",
+   "nimi": "Shakespeare",
+   "tuotteita": 70,
+   "paivitetty": "2026-12-03"
+  },
+  {
+   "handle": "shimano",
+   "nimi": "Shimano",
+   "tuotteita": 220,
+   "paivitetty": "2026-12-03"
+  },
+  {
+   "handle": "siian-onginta",
+   "nimi": "Siian onginta",
+   "tuotteita": 6,
+   "paivitetty": "2026-12-03"
+  },
+  {
+   "handle": "siimat",
+   "nimi": "Siimat",
+   "tuotteita": 190,
+   "paivitetty": "2026-12-04"
+  },
+  {
+   "handle": "simrad",
+   "nimi": "Simrad",
+   "tuotteita": 34,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "sinkkianodit",
+   "nimi": "Sinkkianodit",
+   "tuotteita": 0,
+   "paivitetty": "2026-05-26"
+  },
+  {
+   "handle": "skywatch",
+   "nimi": "Skywatch",
+   "tuotteita": 2,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "smoltti",
+   "nimi": "Smoltti",
+   "tuotteita": 2,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "snow-fox",
+   "nimi": "Snow Fox",
+   "tuotteita": 27,
+   "paivitetty": "2026-12-04"
+  },
+  {
+   "handle": "solvkroken",
+   "nimi": "Solvkroken",
+   "tuotteita": 13,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "soutuveneet-kanootit-ja-sup-laudat",
+   "nimi": "Soutuveneet, kanootit ja SUP-laudat",
+   "tuotteita": 16,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "specimen-setit",
+   "nimi": "Specimen-setit",
+   "tuotteita": 13,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "specimen-vavat",
+   "nimi": "Specimen-vavat",
+   "tuotteita": 69,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "spiderwire",
+   "nimi": "Spiderwire",
+   "tuotteita": 24,
+   "paivitetty": "2026-12-04"
+  },
+  {
+   "handle": "spin-tails",
+   "nimi": "Spin tail -vieheet",
+   "tuotteita": 27,
+   "paivitetty": "2026-12-03"
+  },
+  {
+   "handle": "spinmad",
+   "nimi": "Spinmad",
+   "tuotteita": 5,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "spinnerbaitit",
+   "nimi": "Spinnerbaitit",
+   "tuotteita": 27,
+   "paivitetty": "2026-12-04"
+  },
+  {
+   "handle": "spro",
+   "nimi": "SPRO",
+   "tuotteita": 7,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "stazo",
+   "nimi": "Stazo",
+   "tuotteita": 3,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "stormsure",
+   "nimi": "Stormsure",
+   "tuotteita": 4,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "stoxdal",
+   "nimi": "Stoxdal",
+   "tuotteita": 6,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "strike-pro",
+   "nimi": "Strike Pro & The Pig",
+   "tuotteita": 46,
+   "paivitetty": "2026-12-04"
+  },
+  {
+   "handle": "strike-wire",
+   "nimi": "Strike Wire",
+   "tuotteita": 2,
+   "paivitetty": "2026-12-02"
+  },
+  {
+   "handle": "strikemaster",
+   "nimi": "StrikeMaster",
+   "tuotteita": 15,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "stroft",
+   "nimi": "Stroft",
+   "tuotteita": 4,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "sufix",
+   "nimi": "Sufix",
+   "tuotteita": 32,
+   "paivitetty": "2026-12-03"
+  },
+  {
+   "handle": "sukat",
+   "nimi": "Sukat",
+   "tuotteita": 16,
+   "paivitetty": "2026-12-02"
+  },
+  {
+   "handle": "summer-sport",
+   "nimi": "Summer Sport",
+   "tuotteita": 5,
+   "paivitetty": "2026-11-12"
+  },
+  {
+   "handle": "summit",
+   "nimi": "Summit",
+   "tuotteita": 18,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "super-lappo",
+   "nimi": "Super Lappo",
+   "tuotteita": 2,
+   "paivitetty": "2026-11-12"
+  },
+  {
+   "handle": "svartzonker",
+   "nimi": "Svartzonker",
+   "tuotteita": 73,
+   "paivitetty": "2026-12-04"
+  },
+  {
+   "handle": "synttarit-15-v-juhlaerat",
+   "nimi": "SYNTTÄRIT! 15 v juhlaerät",
+   "tuotteita": 0,
+   "paivitetty": "2026-08-08"
+  },
+  {
+   "handle": "synttarit-elektroniikka",
+   "nimi": "SYNTTÄRIT! Elektroniikka",
+   "tuotteita": 0,
+   "paivitetty": "2026-08-08"
+  },
+  {
+   "handle": "synttarit-happy-angler-15-vuotta",
+   "nimi": "SYNTTÄRIT! Happy Angler 15 vuotta!",
+   "tuotteita": 0,
+   "paivitetty": "2026-08-08"
+  },
+  {
+   "handle": "synttarit-kelat-vavat-setit",
+   "nimi": "SYNTTÄRIT! Kelat, vavat, setit",
+   "tuotteita": 0,
+   "paivitetty": "2026-08-08"
+  },
+  {
+   "handle": "synttarit-perhokalastus",
+   "nimi": "SYNTTÄRIT! Perhokalastus",
+   "tuotteita": 16,
+   "paivitetty": "2026-12-03"
+  },
+  {
+   "handle": "synttarit-tekstiilit",
+   "nimi": "SYNTTÄRIT! Tekstiilit",
+   "tuotteita": 0,
+   "paivitetty": "2026-08-08"
+  },
+  {
+   "handle": "synttarit-veneily",
+   "nimi": "SYNTTÄRIT! Veneily",
+   "tuotteita": 0,
+   "paivitetty": "2026-08-08"
+  },
+  {
+   "handle": "synttarit-vieheet",
+   "nimi": "SYNTTÄRIT! Vieheet",
+   "tuotteita": 0,
+   "paivitetty": "2026-08-08"
+  },
+  {
+   "handle": "syotit-maskit-ja-houkutusaineet",
+   "nimi": "Syötit, mäskit ja houkutusaineet",
+   "tuotteita": 18,
+   "paivitetty": "2026-12-03"
+  },
+  {
+   "handle": "sahkoperamoottorit",
+   "nimi": "Sähköperämoottorit",
+   "tuotteita": 25,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "suosituimmat-taimenvieheet",
+   "nimi": "Taimenvieheet",
+   "tuotteita": 220,
+   "paivitetty": "2026-12-04"
+  },
+  {
+   "handle": "takilat-ja-tarvikkeet",
+   "nimi": "Takilat ja tarvikkeet",
+   "tuotteita": 27,
+   "paivitetty": "2026-12-02"
+  },
+  {
+   "handle": "kalastustakit-ja-kalastushousut",
+   "nimi": "Takit ja housut",
+   "tuotteita": 152,
+   "paivitetty": "2026-12-04"
+  },
+  {
+   "handle": "tarjoukset",
+   "nimi": "Tarjoukset",
+   "tuotteita": 771,
+   "paivitetty": "2026-12-04"
+  },
+  {
+   "handle": "tasapainopilkit-ja-jigipilkit",
+   "nimi": "Tasapainopilkit ja jigipilkit",
+   "tuotteita": 62,
+   "paivitetty": "2026-12-03"
+  },
+  {
+   "handle": "tasku-ja-otsalamput-ja-retkilyhdyt",
+   "nimi": "Tasku- ja otsalamput ja retkilyhdyt",
+   "tuotteita": 54,
+   "paivitetty": "2026-12-04"
+  },
+  {
+   "handle": "tekstiilit",
+   "nimi": "Tekstiilit",
+   "tuotteita": 637,
+   "paivitetty": "2026-12-04"
+  },
+  {
+   "handle": "tekstiilit-uv-suojauksella",
+   "nimi": "Tekstiilit UV-suojauksella",
+   "tuotteita": 40,
+   "paivitetty": "2026-12-03"
+  },
+  {
+   "handle": "teltat-ja-makuupussit",
+   "nimi": "Teltat ja makuupussit",
+   "tuotteita": 59,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "testikokoelma",
+   "nimi": "Testikokoelma",
+   "tuotteita": 167,
+   "paivitetty": "2026-12-04"
+  },
+  {
+   "handle": "testivoittajat-ja-menestyjat",
+   "nimi": "Testivoittajat ja menestyjät",
+   "tuotteita": 43,
+   "paivitetty": "2026-12-03"
+  },
+  {
+   "handle": "thaw",
+   "nimi": "THAW",
+   "tuotteita": 10,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "the-pig",
+   "nimi": "The Pig",
+   "tuotteita": 11,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "thermos",
+   "nimi": "Thermos",
+   "tuotteita": 7,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "toutainvieheet",
+   "nimi": "Toutainvieheet",
+   "tuotteita": 64,
+   "paivitetty": "2026-12-04"
+  },
+  {
+   "handle": "trem",
+   "nimi": "Trem",
+   "tuotteita": 29,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "tume-vaappu",
+   "nimi": "TUME-vaappu",
+   "tuotteita": 9,
+   "paivitetty": "2026-12-02"
+  },
+  {
+   "handle": "turbo-gas",
+   "nimi": "Turbo Gas",
+   "tuotteita": 3,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "tutkat",
+   "nimi": "Tutkat",
+   "tuotteita": 14,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "typhoon",
+   "nimi": "Typhoon",
+   "tuotteita": 22,
+   "paivitetty": "2026-11-23"
+  },
+  {
+   "handle": "tyokalut-ja-retkeilyvalineet",
+   "nimi": "Työkalut ja retkeilyvälineet",
+   "tuotteita": 58,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "tasmakalastus-vieheet",
+   "nimi": "Täsmäkalastus vieheet",
+   "tuotteita": 42,
+   "paivitetty": "2026-12-04"
+  },
+  {
+   "handle": "ugly-stik",
+   "nimi": "Ugly Stik",
+   "tuotteita": 23,
+   "paivitetty": "2026-12-03"
+  },
+  {
+   "handle": "uistelukelat",
+   "nimi": "Uistelukelat",
+   "tuotteita": 33,
+   "paivitetty": "2026-12-03"
+  },
+  {
+   "handle": "uistelupainot-ja-syvaajat",
+   "nimi": "Uistelupainot ja syvääjät",
+   "tuotteita": 14,
+   "paivitetty": "2026-12-04"
+  },
+  {
+   "handle": "uistelusetit",
+   "nimi": "Uistelusetit",
+   "tuotteita": 5,
+   "paivitetty": "2026-12-04"
+  },
+  {
+   "handle": "ultraflex",
+   "nimi": "Ultraflex",
+   "tuotteita": 12,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "ultramax",
+   "nimi": "Ultramax",
+   "tuotteita": 19,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "umpikelasetit",
+   "nimi": "Umpikelasetit",
+   "tuotteita": 7,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "umpikelat",
+   "nimi": "Umpikelat",
+   "tuotteita": 11,
+   "paivitetty": "2026-12-02"
+  },
+  {
+   "handle": "unyl",
+   "nimi": "Unyl",
+   "tuotteita": 3,
+   "paivitetty": "2026-12-03"
+  },
+  {
+   "handle": "uutuudet",
+   "nimi": "Uutuudet",
+   "tuotteita": 63,
+   "paivitetty": "2026-12-03"
+  },
+  {
+   "handle": "vaaat-ja-punnituspussit",
+   "nimi": "Vaa'at ja punnituspussit",
+   "tuotteita": 43,
+   "paivitetty": "2026-12-03"
+  },
+  {
+   "handle": "vaaput",
+   "nimi": "Vaaput",
+   "tuotteita": 220,
+   "paivitetty": "2026-12-04"
+  },
+  {
+   "handle": "vakuumikoneet-ja-pussit",
+   "nimi": "Vakuumikoneet ja -pussit",
+   "tuotteita": 11,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "van-staal",
+   "nimi": "Van Staal",
+   "tuotteita": 7,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "vangen",
+   "nimi": "Vangen",
+   "tuotteita": 1,
+   "paivitetty": "2026-11-28"
+  },
+  {
+   "handle": "vapalaukut-ja-vapaputket",
+   "nimi": "Vapalaukut ja vapaputket",
+   "tuotteita": 37,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "vapatelineet-ja-tarvikkeet",
+   "nimi": "Vapatelineet ja tarvikkeet",
+   "tuotteita": 49,
+   "paivitetty": "2026-12-04"
+  },
+  {
+   "handle": "vavat",
+   "nimi": "Vavat",
+   "tuotteita": 810,
+   "paivitetty": "2026-12-04"
+  },
+  {
+   "handle": "vega",
+   "nimi": "Vega",
+   "tuotteita": 0,
+   "paivitetty": "2026-05-26"
+  },
+  {
+   "handle": "veka",
+   "nimi": "Veka",
+   "tuotteita": 43,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "vene-elektroniikka",
+   "nimi": "Vene-elektroniikka",
+   "tuotteita": 860,
+   "paivitetty": "2026-12-04"
+  },
+  {
+   "handle": "peramoottoritelineet-ja-veneen-sailytys",
+   "nimi": "Veneen kuljetus ja säilytys",
+   "tuotteita": 32,
+   "paivitetty": "2026-12-03"
+  },
+  {
+   "handle": "veneen-valot-ja-venesahko",
+   "nimi": "Veneen valot ja venesähkö",
+   "tuotteita": 200,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "veneily",
+   "nimi": "Veneily",
+   "tuotteita": 635,
+   "paivitetty": "2026-12-04"
+  },
+  {
+   "handle": "veneistuimet-ja-venetuolit",
+   "nimi": "Veneistuimet ja jalat",
+   "tuotteita": 31,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "venekompassit",
+   "nimi": "Venekompassit",
+   "tuotteita": 24,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "venekoydet",
+   "nimi": "Veneköydet",
+   "tuotteita": 38,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "venepilkinta-ja-laituripilkinta",
+   "nimi": "Venepilkintä ja laituripilkintä",
+   "tuotteita": 0,
+   "paivitetty": "2026-05-26"
+  },
+  {
+   "handle": "veneradiot-ja-kaiuttimet",
+   "nimi": "Veneradiot ja -kaiuttimet",
+   "tuotteita": 30,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "verkkokalastus-ja-pyydyskalastus",
+   "nimi": "Verkkokalastus ja pyydyskalastus",
+   "tuotteita": 14,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "vetopellit",
+   "nimi": "Vetopellit",
+   "tuotteita": 2,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "vetorenkaat-ja-vesiurheiluvalineet",
+   "nimi": "Vetorenkaat ja vesiurheiluvälineet",
+   "tuotteita": 5,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "vetouistelu",
+   "nimi": "Vetouistelu",
+   "tuotteita": 72,
+   "paivitetty": "2026-12-04"
+  },
+  {
+   "handle": "vetouisteluvavat",
+   "nimi": "Vetouisteluvavat",
+   "tuotteita": 24,
+   "paivitetty": "2026-12-02"
+  },
+  {
+   "handle": "vhf-radiopuhelimet-ja-vhf-tarvikkeet",
+   "nimi": "VHF-puhelimet",
+   "tuotteita": 22,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "vicke",
+   "nimi": "Vicke",
+   "tuotteita": 6,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "victorinox",
+   "nimi": "Victorinox",
+   "tuotteita": 30,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "victron-energy",
+   "nimi": "Victron Energy",
+   "tuotteita": 26,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "vieheet",
+   "nimi": "Vieheet ja uistimet",
+   "tuotteita": 1427,
+   "paivitetty": "2026-12-04"
+  },
+  {
+   "handle": "viehelajitelmat",
+   "nimi": "Viehelajitelmat",
+   "tuotteita": 118,
+   "paivitetty": "2026-12-04"
+  },
+  {
+   "handle": "viehelaukut-ja-vieherasiat",
+   "nimi": "Viehelaukut ja vieherasiat",
+   "tuotteita": 266,
+   "paivitetty": "2026-12-04"
+  },
+  {
+   "handle": "viking-herring",
+   "nimi": "Viking Herring",
+   "tuotteita": 5,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "virvelit-ja-kalastussetit",
+   "nimi": "Virvelit ja kalastussetit",
+   "tuotteita": 169,
+   "paivitetty": "2026-12-04"
+  },
+  {
+   "handle": "vision",
+   "nimi": "Vision",
+   "tuotteita": 155,
+   "paivitetty": "2026-12-03"
+  },
+  {
+   "handle": "vmc",
+   "nimi": "VMC",
+   "tuotteita": 40,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "vare-pilkki",
+   "nimi": "Väre-Pilkki",
+   "tuotteita": 13,
+   "paivitetty": "2026-12-02"
+  },
+  {
+   "handle": "watersnake",
+   "nimi": "Watersnake",
+   "tuotteita": 5,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "waterwolf",
+   "nimi": "WaterWolf",
+   "tuotteita": 2,
+   "paivitetty": "2026-12-01"
+  },
+  {
+   "handle": "westin",
+   "nimi": "Westin",
+   "tuotteita": 478,
+   "paivitetty": "2026-12-04"
+  },
+  {
+   "handle": "wiggler",
+   "nimi": "Wiggler",
+   "tuotteita": 64,
+   "paivitetty": "2026-12-04"
+  },
+  {
+   "handle": "wildfish",
+   "nimi": "Wildfish",
+   "tuotteita": 3,
+   "paivitetty": "2026-11-12"
+  },
+  {
+   "handle": "yhdistelmalaitteet",
+   "nimi": "Yhdistelmälaitteet",
+   "tuotteita": 109,
+   "paivitetty": "2026-12-04"
+  },
+  {
+   "handle": "yki",
+   "nimi": "Yki",
+   "tuotteita": 12,
+   "paivitetty": "2026-11-12"
+  },
+  {
+   "handle": "arvosteluhitit",
+   "nimi": "Yli ⭐⭐⭐⭐ arvosteluhitit!",
+   "tuotteita": 344,
+   "paivitetty": "2026-12-04"
+  }
+ ]
+}
