@@ -7,7 +7,7 @@ import json, os, sys, time, urllib.request, urllib.error
 
 BASE = "https://happyangler.com/fi"
 UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36",
-      "Accept": "application/json"}
+      "Accept": "application/json", "Cookie": "localization=FI; cart_currency=EUR"}
 
 
 def get(url):
@@ -31,6 +31,21 @@ def num(v):
     except ValueError:
         return None
 
+
+# Tarkistus: näkyykö hinta suomalaiselle asiakkaalle samana (ALV) evästeellä ja ilman
+tark = {}
+for nimi, hdr in [("FI-eväste", UA), ("ei evästettä", {k: v for k, v in UA.items() if k != "Cookie"})]:
+    for u in ["/products/garmin-livescope-2-lvs44-liveanturi.js", "/products.json?limit=1"]:
+        try:
+            with urllib.request.urlopen(urllib.request.Request(BASE + u, headers=hdr), timeout=40) as r:
+                d = json.loads(r.read().decode("utf-8"))
+            if "products" in d:
+                d = d["products"][0]
+            v = (d.get("variants") or [{}])[0]
+            tark[nimi + " " + u] = {"nimi": d.get("title"), "price": v.get("price"), "compare": v.get("compare_at_price")}
+        except Exception as e:
+            tark[nimi + " " + u] = str(e)
+json.dump(tark, open("data/hintatarkistus.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
 kok = json.load(open("data/kokoelmat.json", encoding="utf-8"))["kokoelmat"]
 tuotteet, kokoelmat, virheet = {}, {}, 0
