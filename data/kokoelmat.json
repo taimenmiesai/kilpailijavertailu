@@ -1,6 +1,6 @@
 {
  "haettu": "2026-12-04",
- "lahde": "https://happyangler.com/fi",
+ "lahde": "https://happyangler.fi",
  "uudet": [],
  "poistuneet": [],
  "kokoelmat": [
@@ -660,7 +660,7 @@
    "nimi": "Gerber",
    "tuotteita": 54,
    "paivitetty": "2026-12-01",
-   "valikossa": true
+   "valikossa": false
   },
   {
    "handle": "greys",
@@ -856,7 +856,7 @@
    "nimi": "Hydra",
    "tuotteita": 12,
    "paivitetty": "2026-12-01",
-   "valikossa": false
+   "valikossa": true
   },
   {
    "handle": "hydrauliohjaus-ja-ohjauspyorat",
@@ -1290,7 +1290,7 @@
    "nimi": "Keulamoottorit ja tarvikkeet",
    "tuotteita": 110,
    "paivitetty": "2026-12-04",
-   "valikossa": false
+   "valikossa": true
   },
   {
    "handle": "kinetic",
@@ -2921,7 +2921,7 @@
    "nimi": "Testivoittajat ja menestyjät",
    "tuotteita": 43,
    "paivitetty": "2026-12-03",
-   "valikossa": false
+   "valikossa": true
   },
   {
    "handle": "thaw",
