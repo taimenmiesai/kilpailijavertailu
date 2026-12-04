@@ -49,6 +49,23 @@ while page < 50:
     page += 1
 kok.sort(key=lambda c: c["nimi"].lower())
 
+# Kaupan valikossa (navigaatiossa) olevat kokoelmat: luetaan etusivun
+# <header>/<nav>-osion /collections/-linkit siinä järjestyksessä kuin ne ovat.
+import re
+html = get(BASE + "/") or ""
+m = re.search(r"<header.*?</header>", html, re.S | re.I)
+navhtml = m.group(0) if m else ""
+navhtml += "".join(re.findall(r"<nav.*?</nav>", html, re.S | re.I))
+navhtml += "".join(re.findall(r"<(?:details|div)[^>]*(?:menu|drawer|mega)[^>]*>.*?</(?:details|div)>", html, re.S | re.I))
+valikko = []
+for h in re.findall(r'href="[^"]*?/collections/([a-z0-9\-]+)', navhtml):
+    if h not in valikko and h != "all":
+        valikko.append(h)
+for c in kok:
+    c["valikossa"] = c["handle"] in valikko
+open("data/valikko-debug.txt", "w").write("header %d, nav-osiot %d, valikon kokoelmia %d\n%s" % (
+    len(m.group(0)) if m else 0, len(navhtml), len(valikko), "\n".join(valikko)))
+
 path = "data/kokoelmat.json"
 old = json.load(open(path, encoding="utf-8")) if os.path.exists(path) else {}
 oldset = {c["handle"] for c in old.get("kokoelmat", [])}
