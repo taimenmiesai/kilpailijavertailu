@@ -277,3 +277,4 @@ main > section:first-of-type > h1:first-child{margin-top:8px}
 .tutable .noimg{width:56px;height:56px;flex:none;border-radius:6px;background:var(--border)}
 .tutable .prod img{object-fit:contain;background:#fff}
 button.btnlink{border:0;cursor:pointer;font:600 15px "Open Sans",system-ui,sans-serif}
+.btnlink[hidden]{display:none}
