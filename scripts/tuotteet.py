@@ -7,7 +7,7 @@ import json, os, sys, time, urllib.request, urllib.error
 
 BASE = "https://happyangler.com/fi"
 UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36",
-      "Accept": "application/json", "Cookie": "localization=FI; cart_currency=EUR"}
+      "Accept": "application/json"}
 
 
 def get(url):
@@ -25,27 +25,18 @@ def get(url):
     return None
 
 
+# GitHubin palvelin on Suomen ulkopuolella, joten Shopify antaa hinnat ilman
+# arvonlisäveroa. Lisätään Suomen ALV, jotta hinnat vastaavat suomalaisen asiakkaan
+# näkemiä hintoja. ALV 13,5 % -kokoelman tuotteisiin lisätään 13,5 %, muihin 25,5 %.
+ALV, ALV_ALE, ALE_KOK = 1.255, 1.135, "alv-13-5"
+
+
 def num(v):
     try:
         return round(float(v), 2) if v not in (None, "") else None
     except ValueError:
         return None
 
-
-# Tarkistus: näkyykö hinta suomalaiselle asiakkaalle samana (ALV) evästeellä ja ilman
-tark = {}
-for nimi, hdr in [("FI-eväste", UA), ("ei evästettä", {k: v for k, v in UA.items() if k != "Cookie"})]:
-    for u in ["/products/garmin-livescope-2-lvs44-liveanturi.js", "/products.json?limit=1"]:
-        try:
-            with urllib.request.urlopen(urllib.request.Request(BASE + u, headers=hdr), timeout=40) as r:
-                d = json.loads(r.read().decode("utf-8"))
-            if "products" in d:
-                d = d["products"][0]
-            v = (d.get("variants") or [{}])[0]
-            tark[nimi + " " + u] = {"nimi": d.get("title"), "price": v.get("price"), "compare": v.get("compare_at_price")}
-        except Exception as e:
-            tark[nimi + " " + u] = str(e)
-json.dump(tark, open("data/hintatarkistus.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
 kok = json.load(open("data/kokoelmat.json", encoding="utf-8"))["kokoelmat"]
 tuotteet, kokoelmat, virheet = {}, {}, 0
@@ -92,6 +83,13 @@ for c in kok:
     kokoelmat[c["handle"]] = ids
     time.sleep(0.4)
 
+alennettu = set(kokoelmat.get(ALE_KOK, []))
+for pid, t in tuotteet.items():
+    k = ALV_ALE if pid in alennettu else ALV
+    for f in ("p", "pmax", "ap"):
+        if t.get(f) is not None:
+            t[f] = round(t[f] * k + 1e-9, 2)
+
 if len(tuotteet) < 50:
     raise SystemExit(f"liian vähän tuotteita ({len(tuotteet)}), ei tallenneta")
 path = "data/tuotteet.json"
@@ -100,7 +98,7 @@ if os.path.exists(path):
     if old.get("tuotteet") == tuotteet and old.get("kokoelmat") == kokoelmat:
         print("ei muutoksia")
         sys.exit(0)
-out = {"haettu": time.strftime("%Y-%m-%d"), "lahde": BASE, "tuotteet": tuotteet, "kokoelmat": kokoelmat}
+out = {"haettu": time.strftime("%Y-%m-%d"), "lahde": BASE, "alv": "sis. ALV (laskettu)", "tuotteet": tuotteet, "kokoelmat": kokoelmat}
 json.dump(out, open(path, "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
 print(len(tuotteet), "tuotetta,", len(kokoelmat), "kokoelmaa, epäonnistuneita hakuja", virheet,
       "EAN-koodeja", sum(1 for t in tuotteet.values() if "ean" in t))
