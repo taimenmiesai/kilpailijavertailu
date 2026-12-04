@@ -1,22 +1,24 @@
-name: Oman kaupan kokoelmaluettelo
+name: Oman kaupan kokoelmaluettelo ja tuotteet
 on:
   schedule:
     - cron: "0 7 1 * *"   # kuun 1. päivä klo 9 Suomen aikaa
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ["scripts/kokoelmat.py", ".github/workflows/kokoelmat.yml"]
+    paths: ["scripts/kokoelmat.py", "scripts/tuotteet.py", ".github/workflows/kokoelmat.yml"]
 permissions:
   contents: write
 jobs:
   hae:
     runs-on: ubuntu-latest
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
       - run: python3 scripts/kokoelmat.py
+      - run: python3 scripts/tuotteet.py
       - name: Tallenna jos muuttui
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
           git add -A data/
-          git diff --cached --quiet || (git commit -m "Kokoelmaluettelo päivitetty" && git push)
+          git diff --cached --quiet || (git commit -m "Kokoelmaluettelo ja tuotteet päivitetty" && git push)
