@@ -8,12 +8,15 @@ on:
     paths: ["scripts/kokoelmat.py", "scripts/tuotteet.py", ".github/workflows/kokoelmat.yml"]
 permissions:
   contents: write
+concurrency:
+  group: kokoelmat
+  cancel-in-progress: true
 jobs:
   hae:
     runs-on: ubuntu-latest
     timeout-minutes: 40
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - run: python3 scripts/kokoelmat.py
       - run: python3 scripts/tuotteet.py
       - name: Tallenna jos muuttui
@@ -21,4 +24,8 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
           git add -A data/
-          git diff --cached --quiet || (git commit -m "Kokoelmaluettelo ja tuotteet päivitetty" && git push)
+          git diff --cached --quiet && exit 0
+          git commit -m "Kokoelmaluettelo ja tuotteet päivitetty"
+          # Jos repoon on tullut muutoksia ajon aikana, haetaan ne ensin ja yritetään uudelleen
+          for i in 1 2 3; do git pull --rebase -q && git push && exit 0; sleep 5; done
+          exit 1
