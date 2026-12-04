@@ -1,9 +1,9 @@
-"""Lukee oman kaupan (happyangler.com) kokoelmaluettelon Shopifyn julkisesta
+"""Lukee oman kaupan (happyangler.fi) kokoelmaluettelon Shopifyn julkisesta
 collections.json-rajapinnasta ja tallentaa sen tiedostoon data/kokoelmat.json,
 jos luettelo on muuttunut."""
 import json, os, sys, time, urllib.request
 
-BASES = ["https://happyangler.com/fi", "https://happyangler.com", "https://www.happyangler.fi"]
+BASES = ["https://happyangler.fi", "https://www.happyangler.fi"]
 UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36",
       "Accept": "application/json,text/html;q=0.9,*/*;q=0.8", "Accept-Language": "fi-FI,fi;q=0.9"}
 LOG = []
@@ -69,7 +69,7 @@ path = "data/kokoelmat.json"
 old = json.load(open(path, encoding="utf-8")) if os.path.exists(path) else {}
 oldset = {c["handle"] for c in old.get("kokoelmat", [])}
 newset = {c["handle"] for c in kok}
-if old.get("kokoelmat") == kok:
+if old.get("kokoelmat") == kok and old.get("lahde") == BASE:
     print("ei muutoksia,", len(kok), "kokoelmaa")
     sys.exit(0)
 json.dump({"haettu": time.strftime("%Y-%m-%d"), "lahde": BASE,

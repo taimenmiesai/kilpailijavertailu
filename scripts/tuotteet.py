@@ -1,11 +1,11 @@
-"""Hakee oman kaupan (happyangler.com) tuotteet ja hinnat kokoelmittain
+"""Hakee oman kaupan (happyangler.fi) tuotteet ja hinnat kokoelmittain
 Shopifyn julkisesta products.json-rajapinnasta.
 Tallentaa tiedoston data/tuotteet.json:
   tuotteet: {id: {n nimi, b merkki, h handle, p hinta, ap ennen-hinta, s saatavilla, sku, ean, img}}
   kokoelmat: {kokoelman handle: [tuote-id, ...]}"""
 import json, os, sys, time, urllib.request, urllib.error
 
-BASE = "https://happyangler.com/fi"
+BASE = "https://happyangler.fi"
 UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36",
       "Accept": "application/json"}
 
@@ -23,12 +23,6 @@ def get(url):
             time.sleep(3 * (i + 1))
     print("haku epäonnistui:", url, file=sys.stderr)
     return None
-
-
-# GitHubin palvelin on Suomen ulkopuolella, joten Shopify antaa hinnat ilman
-# arvonlisäveroa. Lisätään Suomen ALV, jotta hinnat vastaavat suomalaisen asiakkaan
-# näkemiä hintoja. ALV 13,5 % -kokoelman tuotteisiin lisätään 13,5 %, muihin 25,5 %.
-ALV, ALV_ALE, ALE_KOK = 1.255, 1.135, "alv-13-5"
 
 
 def num(v):
@@ -86,13 +80,6 @@ for c in kok:
     kokoelmat[c["handle"]] = ids
     time.sleep(0.4)
 
-alennettu = set(kokoelmat.get(ALE_KOK, []))
-for pid, t in tuotteet.items():
-    k = ALV_ALE if pid in alennettu else ALV
-    for f in ("p", "pmax", "ap"):
-        if t.get(f) is not None:
-            t[f] = round(t[f] * k + 1e-9, 2)
-
 if len(tuotteet) < 50:
     raise SystemExit(f"liian vähän tuotteita ({len(tuotteet)}), ei tallenneta")
 path = "data/tuotteet.json"
@@ -101,7 +88,7 @@ if os.path.exists(path):
     if old.get("tuotteet") == tuotteet and old.get("kokoelmat") == kokoelmat:
         print("ei muutoksia")
         sys.exit(0)
-out = {"haettu": time.strftime("%Y-%m-%d"), "lahde": BASE, "alv": "sis. ALV (laskettu)", "tuotteet": tuotteet, "kokoelmat": kokoelmat}
+out = {"haettu": time.strftime("%Y-%m-%d"), "lahde": BASE, "tuotteet": tuotteet, "kokoelmat": kokoelmat}
 json.dump(out, open(path, "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
 print(len(tuotteet), "tuotetta,", len(kokoelmat), "kokoelmaa, epäonnistuneita hakuja", virheet,
       "EAN-koodeja", sum(1 for t in tuotteet.values() if "ean" in t))
