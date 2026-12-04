@@ -1,0 +1,106 @@
+{
+ "paivitetty": "2026-12-04",
+ "huom": "Kauppojen omalla haulla kerätyt hinnat. 'tunniste' = säännölliset lausekkeet, joiden kaikkien pitää täsmätä oman kaupan tuotteen nimeen. 'pois' = jos nimessä on jokin näistä, tuote ei täsmää (esim. lisävarusteet). 'ean' = EAN/UPC-koodit, joilla täsmäys tehdään ensisijaisesti.",
+ "pois": [
+  "teline",
+  "suoja",
+  "kiinnitys",
+  "johto",
+  "kaapeli",
+  "ilman anturia",
+  "varaosa"
+ ],
+ "tuotteet": [
+  {
+   "nimi": "Garmin LiveScope 2 LVS44",
+   "tunniste": [
+    "livescope 2",
+    "lvs ?44"
+   ],
+   "hinnat": {
+    "ruoto": 2229,
+    "kurre": 2301,
+    "soder": 2029
+   },
+   "ean": [
+    "753759369095"
+   ]
+  },
+  {
+   "nimi": "Garmin LiveScope 2 HD LVS42HD",
+   "tunniste": [
+    "livescope 2",
+    "lvs ?42"
+   ],
+   "hinnat": {
+    "ruoto": 2239,
+    "kurre": 2406,
+    "soder": 2119
+   },
+   "ean": [
+    "753759369101"
+   ]
+  },
+  {
+   "nimi": "Garmin Echomap UHD2 92sv + GT56",
+   "tunniste": [
+    "echomap",
+    "uhd ?2",
+    "92 ?sv",
+    "gt56"
+   ],
+   "hinnat": {
+    "ruoto": 999.9,
+    "kurre": 1290,
+    "soder": 1089
+   },
+   "ean": [
+    "753759307967"
+   ]
+  },
+  {
+   "nimi": "Daiwa Fuego LT",
+   "tunniste": [
+    "fuego lt"
+   ],
+   "hinnat": {
+    "ruoto": 99.99,
+    "kurre": 109,
+    "soder": 99,
+    "baits": 99
+   },
+   "alkaen": [
+    "kurre",
+    "soder"
+   ]
+  },
+  {
+   "nimi": "Lamson Liquid Max Cadet",
+   "tunniste": [
+    "lamson",
+    "cadet"
+   ],
+   "hinnat": {
+    "ruoto": 389.9,
+    "soder": 319.9
+   },
+   "alkaen": [
+    "soder"
+   ]
+  },
+  {
+   "nimi": "Daiwa Tatula TWS 300",
+   "tunniste": [
+    "tatula tws ?300"
+   ],
+   "hinnat": {
+    "ruoto": 269.9,
+    "soder": 249,
+    "baits": 189
+   },
+   "ean": [
+    "043178924624"
+   ]
+  }
+ ]
+}

@@ -118,6 +118,27 @@
     </ul>
   </section>
 
+  <section id="tuotteet">
+    <h2>Tuotteet kokoelmittain</h2>
+    <p>Happy Anglerin tuotteet valitusta kokoelmasta. Valikossa ovat <a href="kokoelmat.html">Seurattavat kokoelmat</a> -sivulla valitut kokoelmat. Kilpailijan hinta näkyy, kun tuotteen EAN-koodi tai nimi täsmää kerättyyn hintaan. Halvin on vihreällä. Happy Anglerin hinnat sisältävät ALV:n, joka on lisätty laskennallisesti, joten ne voivat poiketa kaupan hinnasta sentillä.</p>
+    <p class="muted" id="tu-meta">Ladataan tuotteita…</p>
+    <div class="kokbar">
+      <label class="kokhaku">Kokoelma <select id="tu-kok"></select></label>
+      <label class="kokhaku">Hae tuotetta <input type="search" id="tu-haku" placeholder="Nimi, merkki tai tuotekoodi"></label>
+      <label class="kokcb"><input type="checkbox" id="tu-vainverr"> Vain tuotteet, joilla on kilpailijahinta</label>
+    </div>
+    <p class="kokcount" id="tu-count"></p>
+    <div class="table-wrap">
+      <table class="tutable">
+        <thead>
+          <tr><th>Tuote</th><th class="num">Happy Angler</th><th class="num">Ruoto</th><th class="num">Kurre</th><th class="num">Söder</th><th class="num">Baits</th></tr>
+        </thead>
+        <tbody id="tu-body"></tbody>
+      </table>
+    </div>
+    <p><button type="button" class="btnlink" id="tu-lisaa" hidden>Näytä lisää</button></p>
+  </section>
+
   <nav class="pager" aria-label="Sivut">
     <a class="prev" href="baits.html"><small>← Edellinen</small><b>Baits</b></a>
     <a class="next" href="kokoelmat.html"><small>Seuraava →</small><b>Seurattavat kokoelmat</b></a>
@@ -129,5 +150,6 @@
 <dialog id="lb"><img alt=""></dialog>
 <script src="assets/site.js"></script>
 <script src="assets/hintahistoria.js"></script>
+<script src="assets/tuotteet.js"></script>
 </body>
 </html>
