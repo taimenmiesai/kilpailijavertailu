@@ -73,6 +73,9 @@ for c in kok:
                 t["sku"] = sku
             if ean:
                 t["ean"] = ean
+            muut = sorted({v.get("sku") for v in vs[1:] if v.get("sku") and v.get("sku") != sku})
+            if muut:
+                t["e"] = muut  # muiden versioiden (koko, kätisyys) tuotekoodit = EAN-koodit
             if img:
                 t["img"] = img + ("&" if "?" in img else "?") + "width=120"
             tuotteet[pid] = t
