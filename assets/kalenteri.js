@@ -1,6 +1,6 @@
 // Kampanja-arkiston kalenteri
 (function(){
-  var WHO={oma:{n:'Omat',c:'var(--oma)'},ruoto:{n:'Ruoto',c:'var(--ruoto)'},kurre:{n:'Kurre',c:'var(--kurre)'},soder:{n:'Söder',c:'var(--soder)'},baits:{n:'Baits',c:'var(--baits)'}};
+  var WHO={oma:{n:'Omat',c:'var(--oma)'},ruoto:{n:'Ruoto',c:'var(--ruoto)'},kurre:{n:'Kurre',c:'var(--kurre)'},soder:{n:'Söder',c:'var(--soder)'},baits:{n:'Baits',c:'var(--baits)'},motonet:{n:'Motonet',c:'var(--motonet)'}};
   // real: true = kerätty kilpailijan etusivulta (obs = havaintopäivät); false = omien kampanjoiden esimerkki
   var C=[
     {who:'ruoto',s:'2026-09-01',e:'2026-09-30',t:"Garmin-karttakorttikampanja",ch:'Etusivu',real:true,obs:"26.11. ja 4.12.",f:{"Lähde": "Etusivun alatunnisteen linkki ”Garmin karttakorttikampanja 1.–30.9.2026”", "Kesto": "1.–30.9.2026"}},

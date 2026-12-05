@@ -7,7 +7,7 @@
   var body = document.getElementById('tu-body');
   if (!body) return;
   var $ = function (id) { return document.getElementById(id); };
-  var KAUPAT = ['ruoto', 'kurre', 'soder', 'baits'];
+  var KAUPAT = ['ruoto', 'kurre', 'soder', 'baits', 'motonet'];
   var EH = {}, kaikki = [], SIVU = 50, nayta = SIVU, T = null, K = null, KH = [], POIS = null, match = {};
 
   function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return '&#' + c.charCodeAt(0) + ';'; }); }

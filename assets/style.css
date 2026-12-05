@@ -3,7 +3,7 @@
   --bg:#fafff7; --surface:#ffffff; --text:#21231e; --muted:#5c5f57; --border:#e3e6dc;
   --brand:#f57c00; --dark:#21231e;
   --accent:#b35900; --accent-soft:#fff1e2; --warn:#a3461d; --warn-soft:#f9e8de; --good:#1f7a43; --good-soft:#e2f3e8;
-  --ruoto:#c0582b; --kurre:#4f7a2f; --soder:#d42127; --baits:#b8860b;
+  --ruoto:#c0582b; --kurre:#4f7a2f; --soder:#d42127; --baits:#b8860b; --motonet:#1d5fa8;
 }
 @media (prefers-color-scheme: dark){
   :root:not([data-theme="light"]){
@@ -278,3 +278,6 @@ main > section:first-of-type > h1:first-child{margin-top:8px}
 .tutable .prod img{object-fit:contain;background:#fff}
 button.btnlink{border:0;cursor:pointer;font:600 15px "Open Sans",system-ui,sans-serif}
 .btnlink[hidden]{display:none}
+
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--motonet:#6f9fdc}}
+:root[data-theme="dark"]{--motonet:#6f9fdc}
